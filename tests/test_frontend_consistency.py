@@ -428,6 +428,13 @@ class ChunkVersioningTest(unittest.TestCase):
         for rel in chunks1['chunks']:
             self.assertTrue(os.path.isfile(os.path.join(self.site_root, rel)))
 
+    def test_current_referenced_files_survive_pruning_after_retention_window(self):
+        old = time.time() - 49 * 3600
+        with mock.patch.object(gen.os.path, 'getmtime', return_value=old):
+            _, _, _, detail, chunks = self.write_pair()
+        for rel in detail['files'] + [chunks['detailManifest']] + chunks['chunks']:
+            self.assertTrue(os.path.isfile(os.path.join(self.site_root, rel)), rel)
+
     def test_chunks_manifest_published_after_every_referenced_file_exists(self):
         _, _, generation = self.compute_pair_inputs()
         detail = gen.write_detail_chunks([[], [{'key': 'u#', 'abstract': '摘要'}]],

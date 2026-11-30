@@ -133,15 +133,17 @@ def git_added_timestamps(directory, files=None):
     return timestamps
 
 
-def prune_old_versioned_files(directory, pattern):
+def prune_old_versioned_files(directory, pattern, keep_files=()):
     """只删除 48 小时前的旧分片/哈希清单，固定清单与新鲜文件绝不删除。
 
     内容寻址文件发布后仍可能被上一代页面或缓存引用；保留两天兼顾回滚与缓存安全。
+    本次发布仍引用的文件不受保留期限制，避免清单刚发布就被清理。
     CI 全新检出会把所有文件的 mtime 刷成当前时间，因此 tracked 文件按 Git 首次提交
     时间判断年龄；未跟踪的新文件才退回 mtime，避免误删另一并发生成器刚写的文件。
     """
     if not os.path.isdir(directory):
         return 0
+    keep = {os.path.normcase(os.path.abspath(path)) for path in keep_files}
     cutoff = time.time() - VERSIONED_FILE_RETENTION_HOURS * 3600
     candidates = []
     for fname in os.listdir(directory):
@@ -156,6 +158,8 @@ def prune_old_versioned_files(directory, pattern):
     added_at = git_added_timestamps(directory, [rel for _, rel in candidates])
     removed = 0
     for path, rel in candidates:
+        if os.path.normcase(os.path.abspath(path)) in keep:
+            continue
         try:
             born = added_at.get(rel)
             age_base = born if born is not None else os.path.getmtime(path)
@@ -768,6 +772,7 @@ def write_detail_chunks(buckets, updated_at, generation):
     detail_dir = os.path.join(SITE_DIR, 'detail')
     os.makedirs(detail_dir, exist_ok=True)
     files = []
+    written_paths = []
     total = 0
     for i, rows in enumerate(buckets):
         if not rows:
@@ -775,8 +780,9 @@ def write_detail_chunks(buckets, updated_at, generation):
         payload = {'data': rows}
         digest = content_hash(payload)
         fname = f'detail_{i:02d}.{digest}.json'
-        atomic_write_text(os.path.join(detail_dir, fname),
-                          canonical_json(payload).decode('utf-8'))
+        path = os.path.join(detail_dir, fname)
+        atomic_write_text(path, canonical_json(payload).decode('utf-8'))
+        written_paths.append(path)
         files.append('lectures/detail/' + fname)
         total += len(rows)
     manifest = {
@@ -789,12 +795,15 @@ def write_detail_chunks(buckets, updated_at, generation):
     manifest_hash = content_hash(manifest)
     hashed_name = f'manifest.{manifest_hash}.json'
     manifest_text = canonical_json(manifest).decode('utf-8')
-    atomic_write_text(os.path.join(detail_dir, hashed_name), manifest_text)
+    hashed_path = os.path.join(detail_dir, hashed_name)
+    atomic_write_text(hashed_path, manifest_text)
     atomic_write_text(os.path.join(detail_dir, 'manifest.json'), manifest_text)
     prune_old_versioned_files(detail_dir, re.compile(
-        r'detail_\d+(?:\.[0-9a-f]{%d})?\.json' % CONTENT_HASH_LENGTH))
+        r'detail_\d+(?:\.[0-9a-f]{%d})?\.json' % CONTENT_HASH_LENGTH),
+        keep_files=written_paths)
     prune_old_versioned_files(detail_dir, re.compile(
-        r'manifest\.[0-9a-f]{%d}\.json' % CONTENT_HASH_LENGTH))
+        r'manifest\.[0-9a-f]{%d}\.json' % CONTENT_HASH_LENGTH),
+        keep_files=[hashed_path])
     print(f'[done] 长文本分片 {len(files)}/{DETAIL_BUCKETS} 桶 (共 {total} 条, '
           f'{os.path.getsize(os.path.join(detail_dir, "manifest.json"))} B 清单, '
           f'{hashed_name})')
@@ -815,6 +824,7 @@ def write_chunks(data, updated_at, generation, detail_manifest):
         raise FileNotFoundError(f'chunks.json 引用的 detail 清单尚未发布：{detail_manifest_rel}')
 
     chunks = []
+    written_paths = []
     n = len(data)
     for i in range(0, n, CHUNK_SIZE):
         part = data[i:i + CHUNK_SIZE]
@@ -822,8 +832,9 @@ def write_chunks(data, updated_at, generation, detail_manifest):
         payload = {'data': part}
         digest = content_hash(payload)
         fname = f'chunk_{idx:04d}.{digest}.json'
-        atomic_write_text(os.path.join(SITE_DIR, fname),
-                          canonical_json(payload).decode('utf-8'))
+        path = os.path.join(SITE_DIR, fname)
+        atomic_write_text(path, canonical_json(payload).decode('utf-8'))
+        written_paths.append(path)
         chunks.append('lectures/' + fname)
     manifest = {
         'updatedAt': updated_at,
@@ -838,7 +849,8 @@ def write_chunks(data, updated_at, generation, detail_manifest):
     # 主清单必须最后写：此前所有分片与哈希 detail 清单已经可见。
     atomic_write_json(os.path.join(SITE_DIR, 'chunks.json'), manifest)
     prune_old_versioned_files(SITE_DIR, re.compile(
-        r'chunk_\d+(?:\.[0-9a-f]{%d})?\.json' % CONTENT_HASH_LENGTH))
+        r'chunk_\d+(?:\.[0-9a-f]{%d})?\.json' % CONTENT_HASH_LENGTH),
+        keep_files=written_paths)
     print(f'[done] chunks.json + {len(chunks)} 片 (每片 {CHUNK_SIZE} 条, 共 {n} 条)')
     return manifest
 
