@@ -873,13 +873,13 @@
     },
     {
       "date": "2026-12-01",
-      "capturedAt": "2026-12-01T00:57:05+08:00",
-      "site_pv": 2195,
+      "capturedAt": "2026-12-01T14:55:56+08:00",
+      "site_pv": 2196,
       "site_uv": null,
       "page_pv": null,
       "page_uv": null,
       "uv_delta": null,
-      "pv_delta": 3,
+      "pv_delta": 4,
       "note": ""
     }
   ]

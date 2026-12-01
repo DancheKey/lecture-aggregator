@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:57:03+08:00",
+  "updatedAt": "2026-12-01T14:55:54+08:00",
   "data": [
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261218/8898.html",
@@ -419,6 +419,34 @@
       "listTitle": "[2026年12月1日]于江浩——时空对称性、有效理论与散射振幅"
     },
     {
+      "sourceUrl": "http://xz.scnu.edu.cn/a/20261127/387.html",
+      "images": [
+        "http://statics.scnu.edu.cn/pics/xingzhi/2026/1201/1796091997402027.jpg"
+      ],
+      "college": "行知书院",
+      "campus": "汕尾",
+      "title": "制氢·储氢·加氢一一氢燃料电池",
+      "topic": "制氢·储氢·加氢一一氢燃料电池",
+      "lectureStart": "2026-11-30 14:00:00",
+      "lectureEnd": null,
+      "location": "南区教学楼304",
+      "speaker": "陶文艳",
+      "speakerTitle": "副教授",
+      "speakerAffiliation": "华南师范大学材料与新能源学院",
+      "inviter": "",
+      "speakerBio": "陶文艳副教授深耕燃料电池催化剂、电化学传感器方向，多篇论文刊发于国际权威期刊，主持多项科研项目。",
+      "organizer": "行知书院",
+      "publishTime": "2026-11-27 10:00:00",
+      "publishTimeSource": "label",
+      "hasPosterImage": true,
+      "imageParseMethod": "vlm",
+      "abstract": "本次讲座，陶老师将以氢能产业链为主线，从制氢、储氢、加氢三大环节切入，解读氢能产业前沿动态，搭建氢能全链条知识体系，助力同学们拓宽材料学科视野，培育科研创新思维，体会新能源技术的时代价值。",
+      "vlmExtracted": true,
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "20261130 制氢·储氢·加氢一一氢燃料电池"
+    },
+    {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261130/8913.html",
       "images": [],
       "college": "数学科学学院",
@@ -486,6 +514,35 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "勷勤数学•专家报告-黄皓"
+    },
+    {
+      "sourceUrl": "http://xz.scnu.edu.cn/a/20261123/389.html",
+      "images": [
+        "http://statics.scnu.edu.cn/pics/xingzhi/2026/1201/1796092378895773.png"
+      ],
+      "college": "行知书院",
+      "campus": "汕尾",
+      "title": "“挑战杯”哲社类作品的一般评审标准、常见问题诊断及优化策略",
+      "topic": "“挑战杯”哲社类作品的一般评审标准、常见问题诊断及优化策略",
+      "lectureStart": "2026-11-27 19:30:00",
+      "lectureEnd": null,
+      "location": "汕尾校区南教学楼102",
+      "speaker": "颜海娜",
+      "speakerTitle": "",
+      "speakerAffiliation": "",
+      "inviter": "",
+      "speakerBio": "广东省哲社优秀成果奖一等奖\n全国优秀MPA教师\n中国知网高被引学者TOP1%（2024—2025）\n“挑战杯”优秀指导教师",
+      "organizer": "行知书院",
+      "publishTime": "2026-11-23 10:30:00",
+      "publishTimeSource": "label",
+      "hasPosterImage": true,
+      "imageParseMethod": "vlm",
+      "abstract": "助力“挑战杯”大学生课外学术科技竞赛校赛备赛工作，切实提升参赛团队哲学社会科学类作品的选题质量、调研规范与报告写作水平，本次讲座拟从评审视角系统解析哲社类作品的评价导向与得分逻辑，结合典型案例诊断选题、调研设计、报告撰写及答辩呈现中的常见问题，并提出具有针对性和可操作性的优化策略。\n\n内容既服务于校赛参赛团队备赛，也可为调查报告类项目提供有益借鉴，帮助同学们明晰评审要求、规避常见误区、提升作品竞争力。",
+      "vlmExtracted": true,
+      "qaGate": "abstract",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "20261127 “挑战杯”哲社类作品的一般评审标准、常见问题诊断及优化策略"
     },
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261127/8914.html",
