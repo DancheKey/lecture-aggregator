@@ -8,25 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:https://physics.scnu.edu.cn/a/20261123/13437.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
-DTSTART:20261201T070000Z
-DTEND:20261201T080000Z
-SUMMARY:物理学院学术报告（第63期）南京大学杜灵杰至诚
- 特聘教授｜分数量子霍尔效应中涌现的新物理——从"手
- 性引力子"到"部分子"
-LOCATION:理6栋302
-DESCRIPTION:题目：分数量子霍尔效应中涌现的新物理——
- 从"手性引力子"到"部分子"\n主讲：杜灵杰（南京大学）\
- n地点：理6栋302\n主办：物理学院
-URL:https://physics.scnu.edu.cn/a/20261123/13437.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261125/13443.html@danchekey.github.io
 DTSTAMP:20261201T065554Z
 DTSTART:20261202T063000Z
