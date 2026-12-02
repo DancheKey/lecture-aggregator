@@ -5,19 +5,8 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:55:54 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:24:43 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>物理学院学术报告（第66期）University of New South Wales，Prof. Dimitrie Culcer｜Orbital-geometric spin response: inter-band coherence versus orbital-to-spin conversion</title>
-      <link>https://physics.scnu.edu.cn/a/20261125/13443.html</link>
-      <guid isPermaLink="false">https://physics.scnu.edu.cn/a/20261125/13443.html</guid>
-      <pubDate>Wed, 25 Nov 2026 15:04:00 +0800</pubDate>
-      <category>物理学院</category>
-      <description>题目：Orbital-geometric spin response: inter-band coherence versus orbital-to-spin conversion
-主讲：Dimitrie Culcer（University of New South Wales）
-地点：理6栋302
-主办：物理学院</description>
-    </item>
     <item>
       <title>Xiangyu Wu——Electromagnetic Tomography of QCD Matter in Relativistic Heavy-Ion Collisions</title>
       <link>http://iqm.scnu.edu.cn/a/20261130/585.html</link>
@@ -33,7 +22,7 @@
       <title>华师经英Seminar第70期｜Data Centers and Firm Productivity</title>
       <link>https://em.scnu.edu.cn/a/20261203/11280.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261203/11280.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:28:24 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:57:13 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：Data Centers and Firm Productivity
 主讲：陈邱惠（华南师范大学）
@@ -52,10 +41,21 @@
 主办：量子物质研究院</description>
     </item>
     <item>
+      <title>勷勤数学•专家报告-张起帆｜置换多项式和例外多项式</title>
+      <link>http://maths.scnu.edu.cn/a/20261203/8921.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261203/8921.html</guid>
+      <pubDate>Wed, 02 Dec 2026 18:25:56 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：置换多项式和例外多项式
+主讲：张起帆（四川大学）
+地点：数科院东楼401
+主办：数学科学学院</description>
+    </item>
+    <item>
       <title>华师经管学术讲座第558期（管理）｜Forecast-Driven on Pricing, Inventory Pooling and Fulfillment</title>
       <link>https://em.scnu.edu.cn/a/20261203/11281.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261203/11281.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:55:52 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 19:24:41 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：Forecast-Driven on Pricing, Inventory Pooling and Fulfillment
 主讲：钟远光（华南理工大学工商管理学院）
@@ -66,7 +66,7 @@
       <title>勷勤数学•专家报告-张文鹏｜A certain mean values involving Cochrane sums and their identities</title>
       <link>http://maths.scnu.edu.cn/a/20261203/8906.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261203/8906.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:26:28 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:55:17 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：A certain mean values involving Cochrane sums and their identities
 主讲：张文鹏（西北大学）
@@ -77,7 +77,7 @@
       <title>勷勤数学•领军学者报告-吕广世｜The Product of Intersecting FamiliesOn the Hardy-Littlewood-Chowla conjecture</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8915.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8915.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:18:47 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:47:36 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：The Product of Intersecting FamiliesOn the Hardy-Littlewood-Chowla conjecture
 主讲：吕广世（山东大学）
@@ -88,7 +88,7 @@
       <title>勷勤数学•专家报告-吴楚芬｜Sharp minimal wave speed in a nonlocal lattice nutrient-prey-predator system with nutrient recycling and mixotrophy</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8917.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8917.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:20:57 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:49:46 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Sharp minimal wave speed in a nonlocal lattice nutrient-prey-predator system with nutrient recycling and mixotrophy
 主讲：吴楚芬（佛山大学）
@@ -99,7 +99,7 @@
       <title>勷勤数学•专家报告-谢佳佑｜Global existence of weak solutions to a parabolic attraction-repulsion chemotaxis model in three dimensions</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8918.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8918.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:21:39 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:50:28 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Global existence of weak solutions to a parabolic attraction-repulsion chemotaxis model in three dimensions
 主讲：谢佳佑（中山大学）
@@ -110,7 +110,7 @@
       <title>勷勤数学•专家报告-罗永｜Estimates on lifespan of semi-linear heat equations</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8919.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8919.html</guid>
-      <pubDate>Tue, 01 Dec 2026 14:29:54 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:58:43 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Estimates on lifespan of semi-linear heat equations
 主讲：罗永（吉林大学）
@@ -132,7 +132,7 @@
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Tue, 01 Dec 2026 13:57:08 +0800</pubDate>
+      <pubDate>Wed, 02 Dec 2026 18:25:57 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）

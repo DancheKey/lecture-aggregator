@@ -8,27 +8,8 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:https://physics.scnu.edu.cn/a/20261125/13443.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
-DTSTART:20261202T063000Z
-DTEND:20261202T073000Z
-SUMMARY:物理学院学术报告（第66期）University of New South Wale
- s，Prof. Dimitrie Culcer｜Orbital-geometric spin response: inter-band c
- oherence versus orbital-to-spin conversion
-LOCATION:理6栋302
-DESCRIPTION:题目：Orbital-geometric spin response: inter-band coherence
-  versus orbital-to-spin conversion\n主讲：Dimitrie Culcer（University
-  of New South Wales）\n地点：理6栋302\n主办：物理学院
-URL:https://physics.scnu.edu.cn/a/20261125/13443.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261130/585.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261203T020000Z
 DTEND:20261203T030000Z
 SUMMARY:Xiangyu Wu——Electromagnetic Tomography of QCD Matter in Relati
@@ -46,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261203/11280.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261203T043000Z
 DTEND:20261203T053000Z
 SUMMARY:华师经英Seminar第70期｜Data Centers and Firm Productivity
@@ -63,7 +44,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261130/586.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261203T060000Z
 DTEND:20261203T070000Z
 SUMMARY:石盼盼——从格点能级到强子散射与奇特强子态—
@@ -83,8 +64,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261203/8921.html@danchekey.github.io
+DTSTAMP:20261202T112443Z
+DTSTART:20261203T070000Z
+DTEND:20261203T080000Z
+SUMMARY:勷勤数学•专家报告-张起帆｜置换多项式和例外
+ 多项式
+LOCATION:数科院东楼401
+DESCRIPTION:题目：置换多项式和例外多项式\n主讲：张起帆
+ （四川大学）\n地点：数科院东楼401\n主办：数学科学学
+ 院
+URL:http://maths.scnu.edu.cn/a/20261203/8921.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261203/11281.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261203T073000Z
 DTEND:20261203T083000Z
 SUMMARY:华师经管学术讲座第558期（管理）｜Forecast-Driven on
@@ -103,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261203/8906.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261203T080000Z
 DTEND:20261203T090000Z
 SUMMARY:勷勤数学•专家报告-张文鹏｜A certain mean values invo
@@ -121,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8915.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261205T010000Z
 DTEND:20261205T020000Z
 SUMMARY:勷勤数学•领军学者报告-吕广世｜The Product of Inter
@@ -139,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8917.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261205T063000Z
 DTEND:20261205T073000Z
 SUMMARY:勷勤数学•专家报告-吴楚芬｜Sharp minimal wave speed i
@@ -159,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8918.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261205T073000Z
 DTEND:20261205T083000Z
 SUMMARY:勷勤数学•专家报告-谢佳佑｜Global existence of weak s
@@ -179,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8919.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261205T083000Z
 DTEND:20261205T093000Z
 SUMMARY:勷勤数学•专家报告-罗永｜Estimates on lifespan of semi
@@ -197,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://skc.scnu.edu.cn/a/20261106/1125.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261210T060000Z
 DTEND:20261210T070000Z
 SUMMARY:华南师范大学砺儒讲坛第149讲： 预测人口的空间
@@ -215,7 +214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8898.html@danchekey.github.io
-DTSTAMP:20261201T065554Z
+DTSTAMP:20261202T112443Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:勷勤数学•专家报告-杨绮云｜Dimensional reduction for 

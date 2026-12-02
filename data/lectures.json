@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:55:54+08:00",
+  "updatedAt": "2026-12-02T19:24:43+08:00",
   "data": [
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261218/8898.html",
@@ -68,7 +68,17 @@
       "timeNote": "same-year;cv-url-date-mismatch",
       "timeUnknownSource": "auto",
       "timeUnknown": false,
-      "listTitle": "华南师范大学砺儒讲坛第149讲： 预测人口的空间分布——跨越10年的Zipf’s Law研究（陆铭教授）"
+      "listTitle": "华南师范大学砺儒讲坛第149讲： 预测人口的空间分布——跨越10年的Zipf’s Law研究（陆铭教授）",
+      "sources": [
+        {
+          "sourceUrl": "https://em.scnu.edu.cn/a/20261210/11286.html",
+          "college": "经济与管理学院",
+          "campus": "大学城",
+          "title": "华南师范大学砺儒讲坛第149讲"
+        }
+      ],
+      "merged": true,
+      "sourceCount": 2
     },
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261205/8919.html",
@@ -241,6 +251,35 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "● 华师经管学术讲座第558期（管理）"
+    },
+    {
+      "sourceUrl": "http://maths.scnu.edu.cn/a/20261203/8921.html",
+      "images": [],
+      "college": "数学科学学院",
+      "campus": "石牌",
+      "title": "勷勤数学•专家报告-张起帆",
+      "topic": "置换多项式和例外多项式",
+      "lectureStart": "2026-12-03 15:00:00",
+      "lectureEnd": "2026-12-03 16:00:00",
+      "location": "数科院东楼401",
+      "speaker": "张起帆",
+      "speakerTitle": "教授",
+      "speakerAffiliation": "四川大学",
+      "inviter": "魏国新",
+      "speakerBio": "张起帆,男,四川大学数学学院教授,广安理工学院银龄教授。研究方向是数论及应用。1995年在四川大学数学系获得博士学位,留系工作至今,同年晋升副教授,2004年任教授。2004年访问美国哥伦比亚大学和加州大学 Irvine 分校,2005年至2006年受教育部留学基金委委派访问美国哈佛大学,多次访问中国科学院晨兴数学中心。负责过国家自然科学基金项目和横向研究项目。2026年在四川大学退休,受聘四川省银龄计划任广安理工学院教授。",
+      "organizer": "数学科学学院",
+      "publishTime": "2026-12-03 11:41:00",
+      "publishTimeSource": "label",
+      "timeConfidence": "high",
+      "timeNote": "same-day-normal",
+      "abstract": "有限域上的置换多项式和例外多项式是两个密切相联的对象。1970年有人证明了例外多项式一定是置换多项式,但证明非常复杂。第一个简单证明出现在1991年的第一届有限域会议上,万大庆证明了非置换多项式的值域的一个界,附带证明了它,这在当时引起不小的轰动。那次会议上万大庆还提出了一个描述例外多项式次数的猜想,后被称为Carlitz-万猜想,Lenstra于1994年证明了这个猜想,他本人没有发文,由别人代写文章解释Lenstra的证明,后来又出现过几个新证明。 报告围绕这两个背景,首先通过纯线性代数讨论自包含地证明一个稍弱于万大庆的界,同样能够推出例外多项式是置换多项式;然后推广\"例外\"的概念到一般范畴上,在一个具体的范畴上简单清晰地呈现推广的Carlitz-万猜想和证明。",
+      "llmTextEnhanced": true,
+      "llmVerdict": "consistent",
+      "llmSpeakerSource": null,
+      "llmAdopted": "speakerTitle",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "勷勤数学•专家报告-张起帆"
     },
     {
       "sourceUrl": "http://iqm.scnu.edu.cn/a/20261130/586.html",
