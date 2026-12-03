@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:24:43+08:00",
+  "updatedAt": "2026-12-04T02:12:40+08:00",
   "data": [
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261218/8898.html",
@@ -40,6 +40,36 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "勷勤数学•专家报告-杨绮云"
+    },
+    {
+      "sourceUrl": "http://iqm.scnu.edu.cn/a/20261203/588.html",
+      "images": [
+        "http://statics.scnu.edu.cn/pics/iqm/2026/1203/1796279433576893.png"
+      ],
+      "college": "量子物质研究院",
+      "campus": "大学城",
+      "title": "郑阳恒——Migdal效应直接观测和暗物质探测",
+      "topic": "Migdal 效应直接观测和暗物质探测",
+      "lectureStart": "2026-12-14 10:00:00",
+      "lectureEnd": null,
+      "location": "理8栋118学术报告厅",
+      "speaker": "郑阳恒",
+      "speakerTitle": "教授",
+      "speakerAffiliation": "中国科学院大学",
+      "inviter": "",
+      "speakerBio": "郑阳恒,中国科学院大学教授、副校长,国家自然科学基金委创新研究群体负责人。获得了中国科学技术大学学士学位、美国夏威夷大学博士学位。2007年回国,在中国科学院大学组建粒子物理实验研究团队,曾任 BESIII 实验物理协调人、执行委员会委员、共同发言人。先后参与日本 KEK 的 Belle 实验、美国费米实验室的 CDF 实验、北京正负电子对撞机 BESIII 实验以及欧洲大型强子对撞机上的 CMS 和 LHCb 实验,在粒子与辐射探测、基础软件研发、强子物理与味物理研究中取得亮点成果:带领团队发现了一系列构成谱系的四夸克奇特强子,系统研究了粲重子 Λ c 的产生与衰变性质,并首次直接观测到米格达尔效应等。目前正推动下一代高亮度正负电子对撞实验——超级陶粲装置 STCF 。",
+      "organizer": "量子物质研究院",
+      "publishTime": "2026-12-03 14:29:00",
+      "publishTimeSource": "position",
+      "hasPosterImage": true,
+      "imageParseMethod": "vlm",
+      "abstract": "本研究团队利用自主研制的\"微结构气体探测器+像素读出芯片 \" 组合的超灵敏探测系统,首次在中子-原子核散射实验中直接证实了1939年基于量子力学预言的米格达尔效应,为突破轻质量暗物质探测的阈值限制提供了关键依据。基于该米格达尔效应观测中所发展的敏感探测技术,团队正在研发新一代低阈值暗物质探测器,依托我国锦屏深地实验室寻找质量低于 GeV 的暗物质粒子。",
+      "vlmExtracted": true,
+      "timeConfidence": "high",
+      "timeNote": "authoritative-label",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "[2026年12月14日] 郑阳恒——Migdal效应直接观测和暗物质探测"
     },
     {
       "sourceUrl": "http://skc.scnu.edu.cn/a/20261106/1125.html",
@@ -192,6 +222,35 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "勷勤数学•领军学者报告-吕广世"
+    },
+    {
+      "sourceUrl": "http://iqm.scnu.edu.cn/a/20261203/587.html",
+      "images": [],
+      "college": "量子物质研究院",
+      "campus": "大学城",
+      "title": "李想——人工智能赋能的理论物理研究",
+      "topic": "人工智能赋能的理论物理研究",
+      "lectureStart": "2026-12-04 10:00:00",
+      "lectureEnd": "2026-12-04 11:00:00",
+      "location": "理8栋118学术报告厅",
+      "speaker": "李想",
+      "speakerTitle": "博士后",
+      "speakerAffiliation": "北京大学",
+      "inviter": "冯波 教授 报告",
+      "speakerBio": "李想,北京大学物理学院理论物理博士后。 2020年获北京大学物理学学士, 2025年获理论物理博士(导师马滟青)。研究方向为人工智能在基础物理与量子场论中的应用、多圈费曼积分与高阶微扰计算。主要成果包括格点 QCD 夸克关联函数三圈匹配与劈裂函数提取、 AI-Newton 物理定律自主发现系统、费曼积分生成函数约化方法。主持国自然博士后项目和中国博士后科学基金,入选北京大学博雅博士后。",
+      "organizer": "量子物质研究院",
+      "publishTime": "2026-12-03 14:15:00",
+      "publishTimeSource": "position",
+      "timeConfidence": "high",
+      "timeNote": "authoritative-label",
+      "abstract": "理论物理研究需要构造描述现象的物理概念与理论模型,依据物理定律进行推理,并通过计算给出可检验的预言。本报告围绕这三个环节,介绍报告人在人工智能方法及其理论物理应用方面的研究。报告从 AI-Newton 出发,介绍我们探索出的在不预先给定质量、力等概念的条件下,构造可跨实验使用的物理概念与规律的方法。引入大语言模型后,如何验证推理正确性成为了重要的问题,报告将展示如何将复杂问题中的建模、定律选择和推导分解为可独立核验的步骤,从而提高物理推理的可验证性。进一步的,面向前沿问题,报告将介绍在 AI 智能体帮助下开展的多项研究,包括探索费曼积分计算方法,加速圈图计算,构建理论模型。最后,报告还将简要介绍报告人的其他工作,并结合这些研究中的实际困难,展望人工智能将如何进一步地帮助理论物理的研究。",
+      "llmTextEnhanced": true,
+      "llmVerdict": "consistent",
+      "llmSpeakerSource": null,
+      "llmAdopted": "speakerTitle",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "[2026年12月4日]李想——人工智能赋能的理论物理研究"
     },
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261203/8906.html",

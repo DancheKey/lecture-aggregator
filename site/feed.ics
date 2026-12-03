@@ -8,92 +8,16 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:https://em.scnu.edu.cn/a/20261203/11280.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
-DTSTART:20261203T043000Z
-DTEND:20261203T053000Z
-SUMMARY:华师经英Seminar第70期｜Data Centers and Firm Productivity
-LOCATION:文2栋301会议室
-DESCRIPTION:题目：Data Centers and Firm Productivity\n主讲：陈邱
- 惠（华南师范大学）\n地点：文2栋301会议室\n主办：经
- 济与管理学院
-URL:https://em.scnu.edu.cn/a/20261203/11280.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:http://iqm.scnu.edu.cn/a/20261130/586.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
-DTSTART:20261203T060000Z
-DTEND:20261203T070000Z
-SUMMARY:石盼盼——从格点能级到强子散射与奇特强子态—
- —有限体积效应与格点QCD谱学分析｜从格点能级到强子
- 散射与奇特强子态——有限体积效应与格点 QCD 谱学分
- 析
+UID:http://iqm.scnu.edu.cn/a/20261203/587.html@danchekey.github.io
+DTSTAMP:20261203T181240Z
+DTSTART:20261204T020000Z
+DTEND:20261204T030000Z
+SUMMARY:李想——人工智能赋能的理论物理研究
 LOCATION:理8栋118学术报告厅
-DESCRIPTION:题目：从格点能级到强子散射与奇特强子态—
- —有限体积效应与格点 QCD 谱学分析\n主讲：石盼盼（西
- 班牙微粒物理研究所）\n地点：理8栋118学术报告厅\n主
- 办：量子物质研究院
-URL:http://iqm.scnu.edu.cn/a/20261130/586.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261203/8921.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
-DTSTART:20261203T070000Z
-DTEND:20261203T080000Z
-SUMMARY:勷勤数学•专家报告-张起帆｜置换多项式和例外
- 多项式
-LOCATION:数科院东楼401
-DESCRIPTION:题目：置换多项式和例外多项式\n主讲：张起帆
- （四川大学）\n地点：数科院东楼401\n主办：数学科学学
- 院
-URL:http://maths.scnu.edu.cn/a/20261203/8921.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:https://em.scnu.edu.cn/a/20261203/11281.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
-DTSTART:20261203T073000Z
-DTEND:20261203T083000Z
-SUMMARY:华师经管学术讲座第558期（管理）｜Forecast-Driven on
-  Pricing\, Inventory Pooling and Fulfillment
-LOCATION:大学城校园文二栋301会议室
-DESCRIPTION:题目：Forecast-Driven on Pricing\, Inventory Pooling and Fu
- lfillment\n主讲：钟远光（华南理工大学工商管理学院）\n
- 地点：大学城校园文二栋301会议室\n主办：经济与管理
- 学院
-URL:https://em.scnu.edu.cn/a/20261203/11281.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261203/8906.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
-DTSTART:20261203T080000Z
-DTEND:20261203T090000Z
-SUMMARY:勷勤数学•专家报告-张文鹏｜A certain mean values invo
- lving Cochrane sums and their identities
-LOCATION:数科院东楼401
-DESCRIPTION:题目：A certain mean values involving Cochrane sums and the
- ir identities\n主讲：张文鹏（西北大学）\n地点：数科院
- 东楼401\n主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261203/8906.html
+DESCRIPTION:题目：人工智能赋能的理论物理研究\n主讲：李
+ 想（北京大学）\n地点：理8栋118学术报告厅\n主办：量
+ 子物质研究院
+URL:http://iqm.scnu.edu.cn/a/20261203/587.html
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -102,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8915.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
+DTSTAMP:20261203T181240Z
 DTSTART:20261205T010000Z
 DTEND:20261205T020000Z
 SUMMARY:勷勤数学•领军学者报告-吕广世｜The Product of Inter
@@ -120,7 +44,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8917.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
+DTSTAMP:20261203T181240Z
 DTSTART:20261205T063000Z
 DTEND:20261205T073000Z
 SUMMARY:勷勤数学•专家报告-吴楚芬｜Sharp minimal wave speed i
@@ -140,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8918.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
+DTSTAMP:20261203T181240Z
 DTSTART:20261205T073000Z
 DTEND:20261205T083000Z
 SUMMARY:勷勤数学•专家报告-谢佳佑｜Global existence of weak s
@@ -160,7 +84,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8919.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
+DTSTAMP:20261203T181240Z
 DTSTART:20261205T083000Z
 DTEND:20261205T093000Z
 SUMMARY:勷勤数学•专家报告-罗永｜Estimates on lifespan of semi
@@ -178,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://skc.scnu.edu.cn/a/20261106/1125.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
+DTSTAMP:20261203T181240Z
 DTSTART:20261210T060000Z
 DTEND:20261210T070000Z
 SUMMARY:华南师范大学砺儒讲坛第149讲： 预测人口的空间
@@ -195,8 +119,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://iqm.scnu.edu.cn/a/20261203/588.html@danchekey.github.io
+DTSTAMP:20261203T181240Z
+DTSTART:20261214T020000Z
+DTEND:20261214T030000Z
+SUMMARY:郑阳恒——Migdal效应直接观测和暗物质探测｜Migdal
+  效应直接观测和暗物质探测
+LOCATION:理8栋118学术报告厅
+DESCRIPTION:题目：Migdal 效应直接观测和暗物质探测\n主讲
+ ：郑阳恒（中国科学院大学）\n地点：理8栋118学术报告
+ 厅\n主办：量子物质研究院
+URL:http://iqm.scnu.edu.cn/a/20261203/588.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8898.html@danchekey.github.io
-DTSTAMP:20261202T112443Z
+DTSTAMP:20261203T181240Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:勷勤数学•专家报告-杨绮云｜Dimensional reduction for 
