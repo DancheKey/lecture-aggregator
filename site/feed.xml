@@ -5,24 +5,13 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:12:40 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:00:47 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>李想——人工智能赋能的理论物理研究</title>
-      <link>http://iqm.scnu.edu.cn/a/20261203/587.html</link>
-      <guid isPermaLink="false">http://iqm.scnu.edu.cn/a/20261203/587.html</guid>
-      <pubDate>Thu, 03 Dec 2026 14:15:00 +0800</pubDate>
-      <category>量子物质研究院</category>
-      <description>题目：人工智能赋能的理论物理研究
-主讲：李想（北京大学）
-地点：理8栋118学术报告厅
-主办：量子物质研究院</description>
-    </item>
     <item>
       <title>勷勤数学•领军学者报告-吕广世｜The Product of Intersecting FamiliesOn the Hardy-Littlewood-Chowla conjecture</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8915.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8915.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:35:33 +0800</pubDate>
+      <pubDate>Fri, 04 Dec 2026 13:23:40 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：The Product of Intersecting FamiliesOn the Hardy-Littlewood-Chowla conjecture
 主讲：吕广世（山东大学）
@@ -33,7 +22,7 @@
       <title>勷勤数学•专家报告-吴楚芬｜Sharp minimal wave speed in a nonlocal lattice nutrient-prey-predator system with nutrient recycling and mixotrophy</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8917.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8917.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:37:43 +0800</pubDate>
+      <pubDate>Fri, 04 Dec 2026 13:25:50 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Sharp minimal wave speed in a nonlocal lattice nutrient-prey-predator system with nutrient recycling and mixotrophy
 主讲：吴楚芬（佛山大学）
@@ -44,7 +33,7 @@
       <title>勷勤数学•专家报告-谢佳佑｜Global existence of weak solutions to a parabolic attraction-repulsion chemotaxis model in three dimensions</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8918.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8918.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:38:25 +0800</pubDate>
+      <pubDate>Fri, 04 Dec 2026 13:26:32 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Global existence of weak solutions to a parabolic attraction-repulsion chemotaxis model in three dimensions
 主讲：谢佳佑（中山大学）
@@ -55,12 +44,23 @@
       <title>勷勤数学•专家报告-罗永｜Estimates on lifespan of semi-linear heat equations</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8919.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8919.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:46:40 +0800</pubDate>
+      <pubDate>Fri, 04 Dec 2026 13:34:47 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Estimates on lifespan of semi-linear heat equations
 主讲：罗永（吉林大学）
 地点：数科院东楼401
 主办：数学科学学院</description>
+    </item>
+    <item>
+      <title>物理学院学术报告（第67期）澳门科学馆秘书长黄逸恒｜跨越场域的科学赋权:澳门科学馆&quot;馆校合作&quot;模式</title>
+      <link>https://physics.scnu.edu.cn/a/20261204/13449.html</link>
+      <guid isPermaLink="false">https://physics.scnu.edu.cn/a/20261204/13449.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:20:00 +0800</pubDate>
+      <category>物理学院</category>
+      <description>题目：跨越场域的科学赋权:澳门科学馆&quot;馆校合作&quot;模式
+主讲：黄逸恒（澳门科学馆秘书长）
+地点：理6栋320
+主办：物理学院</description>
     </item>
     <item>
       <title>华南师范大学砺儒讲坛第149讲： 预测人口的空间分布——跨越10年的Zipf’s Law研究（陆铭教授）</title>
@@ -88,7 +88,7 @@
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:13:54 +0800</pubDate>
+      <pubDate>Fri, 04 Dec 2026 13:02:01 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）

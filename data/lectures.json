@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:12:40+08:00",
+  "updatedAt": "2026-12-04T14:00:47+08:00",
   "data": [
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261218/8898.html",
@@ -109,6 +109,47 @@
       ],
       "merged": true,
       "sourceCount": 2
+    },
+    {
+      "sourceUrl": "https://physics.scnu.edu.cn/a/20261204/13449.html",
+      "images": [],
+      "college": "物理学院",
+      "campus": "大学城",
+      "title": "物理学院学术报告（第67期）澳门科学馆秘书长黄逸恒",
+      "topic": "跨越场域的科学赋权:澳门科学馆\"馆校合作\"模式",
+      "lectureStart": "2026-12-07 14:30:00",
+      "lectureEnd": null,
+      "location": "理6栋320",
+      "speaker": "黄逸恒",
+      "speakerTitle": "秘书长",
+      "speakerAffiliation": "澳门科学馆秘书长",
+      "inviter": "",
+      "speakerBio": "黄逸恒,教育学博士。现职澳门科学馆秘书长,澳门理工大学及澳门圣若瑟大学兼任助理教授、博士及硕士生导师,具备多年学校管理与教学经验。曾任澳门特区社会文化司司长办公室教育范畴政策顾问、教育及青年发展局专责教育规划及课程发展处长,长期从事课程发展、政策研究、教育改革及师资培训工作。",
+      "organizer": "物理学院",
+      "publishTime": "2026-12-04 09:20:00",
+      "publishTimeSource": "companion",
+      "timeConfidence": "high",
+      "timeNote": "authoritative-label",
+      "abstract": "讲座主要探讨澳门科学馆如何转型为教育型科技资源平台。内容聚焦\"政—馆—校—企—研\"协同机制,结合科学普及、教师赋能、全纳教育及\"青年科技村\"实践,剖析\"馆校合作 + \"如何推动资源普惠与资本转换,构建普及、提高与拔尖并重的科学教育生态,迈向粤港澳大湾区科学教育枢纽。",
+      "llmTextEnhanced": true,
+      "llmVerdict": "llm",
+      "llmSpeakerSource": null,
+      "llmSelfExtract": {
+        "speaker": null,
+        "speakerTitle": null,
+        "affiliation": null,
+        "lectureStart": null,
+        "lectureEnd": null,
+        "location": null,
+        "topic": null,
+        "title": null
+      },
+      "llmRejected": "speakerAffiliation",
+      "llmRejectReason": "speakerAffiliation@invalid:澳门科学馆",
+      "llmAdopted": "speakerTitle",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "2026年12月07日物理学院学术报告（第67期）澳门科学馆秘书长黄逸恒"
     },
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261205/8919.html",
@@ -51535,7 +51576,7 @@
       "title": "行知书院科学教育发展与创新训练营",
       "topic": "行知书院科学教育发展与创新训练营",
       "lectureStart": "2023-05-31 08:00:00",
-      "lectureEnd": "2023-06-02 08:00:00",
+      "lectureEnd": null,
       "location": "汕尾校区南区教学楼",
       "speaker": "包雷",
       "speakerTitle": "双聘教授",
@@ -51548,14 +51589,14 @@
       "listTitle": "行知书院科学教育发展与创新训练营",
       "imageParseMethod": "vlm",
       "hasPosterImage": true,
-      "timeUnknown": true,
+      "timeUnknown": false,
       "images": [
         "http://statics.scnu.edu.cn/pics/xingzhi/2023/1218/20231218085801627.png",
         "http://statics.scnu.edu.cn/pics/xingzhi/2024/0304/1709541493331756.jpg",
         "http://statics.scnu.edu.cn/statics/images/xingzhi/xzqrcode.jpg"
       ],
       "speakerBio": "主讲专家：包雷，美国俄亥俄州立大学物理系和教育学院双聘教授，国际华人物理及天文学会会长。研究领域包括:科学及物理学科教育，科学思维模型和测评，知识整合深度学习模型和测评，中美教育比较，认知理论模型，复杂系统模型，等等。包雷教授主持多项美国国家科学基金项目，主要研究成果发表于SCIENCE等国际著名期刊。",
-      "timeUnknownSource": "human"
+      "timeUnknownSource": "auto"
     },
     {
       "sourceUrl": "https://physics.scnu.edu.cn/a/20230526/12310.html",
