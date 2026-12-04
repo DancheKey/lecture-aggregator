@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:00:47+08:00",
+  "updatedAt": "2026-12-05T07:17:03+08:00",
   "data": [
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261218/8898.html",
@@ -263,6 +263,36 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "勷勤数学•领军学者报告-吕广世"
+    },
+    {
+      "sourceUrl": "http://life.scnu.edu.cn/a/20261204/6876.html",
+      "images": [
+        "http://statics.scnu.edu.cn/pics/life/2026/1204/1796371960393231.jpg"
+      ],
+      "college": "生命科学学院",
+      "campus": "石牌",
+      "title": "学术讲座：Decoding the Hidden Functions of Proteins",
+      "topic": "Decoding the Hidden Functions of Proteins",
+      "lectureStart": "2026-12-04 14:30:00",
+      "lectureEnd": null,
+      "location": "生命科学学院102会议室",
+      "speaker": "沈星星",
+      "speakerTitle": "教授",
+      "speakerAffiliation": "浙江大学",
+      "inviter": "",
+      "speakerBio": "沈星星，浙江大学长聘教授，其课题组长期立足理论与算法构建，探索昆虫功能未知基因（“暗物质”基因）的演化规律与分子功能。报告主要内容包括：1）揭示水平转移基因在昆虫中广泛分布，并证实其增强雄性昆虫求偶行为，拓展了基因获取的边界；2）构建基因-基因共进 化全局图谱，挖掘出调控线粒体稳态的新长寿基因；3）基于AI预测的大规模蛋白3D结构数据，发现了“序列分化-结构保守-功能相似”范式，并揭示了抗病毒先天免疫受体在昆虫中普遍存在。研究成果发表在Cell、Science (Letter)、Cell Research、Nature Aging等重要期刊上。",
+      "organizer": "生命科学学院",
+      "publishTime": "2026-12-04 16:03:00",
+      "publishTimeSource": "label",
+      "hasPosterImage": true,
+      "imageParseMethod": "vlm",
+      "vlmExtracted": true,
+      "timeConfidence": "high",
+      "timeNote": "authoritative-label",
+      "host": "刘素宁",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "2026年12月4日学术讲座：Decoding the Hidden Functions of Proteins"
     },
     {
       "sourceUrl": "http://iqm.scnu.edu.cn/a/20261203/587.html",
