@@ -438,8 +438,13 @@ class TestDiscoveryFiles(unittest.TestCase):
             xml = f.read()
         self.assertIn('<urlset', xml)
         locs = re.findall(r'<loc>([^<]+)</loc>', xml)
-        self.assertEqual(len(locs), len(PAGES), f'sitemap 应有 {len(PAGES)} 条，实际 {len(locs)}')
+        # 2026-12-05 起单场 Event 页也进 sitemap，不再恒为 3 条；
+        # 但三个主页面必须排在最前且仍被收录。
+        self.assertGreaterEqual(len(locs), len(PAGES),
+                                f'sitemap 至少应有 {len(PAGES)} 条，实际 {len(locs)}')
         base = _site_base_url()
+        expected_main = [base + PAGE_PATH[p] for p in PAGES]
+        self.assertEqual(locs[:len(PAGES)], expected_main, 'sitemap 缺主页面或顺序漂移')
         for loc in locs:
             self.assertTrue(loc.startswith(base),
                             f'sitemap 的 loc 必须以 {base} 开头（GitHub Pages 项目页子路径），实际 {loc}')
@@ -450,7 +455,9 @@ class TestDiscoveryFiles(unittest.TestCase):
                   encoding='utf-8') as f:
             src = f.read()
         self.assertIn('def write_sitemap(', src, 'generate_frontend_data.py 缺 write_sitemap')
-        self.assertIn('write_sitemap(updated_at)', src, 'main() 里没有调用 write_sitemap')
+        # 2026-12-05 起 write_sitemap 多接一个事件页路径参数，不能锁死字面量
+        self.assertRegex(src, r'write_sitemap\(updated_at(?:\s*,\s*\w+)?\)',
+                         'main() 里没有调用 write_sitemap')
 
     def test_robots存在且指向sitemap(self):
         path = os.path.join(_SITE, 'robots.txt')

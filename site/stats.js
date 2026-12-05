@@ -33,7 +33,6 @@ const SORT_KEY_LIKES = 'likes';
 // 想听数（2026-10-19 用户要求）：与访问/点赞同构的第三个互动指标。数据来自
 // lectureStats[k].wants（与首页卡片同一份计数），不需要 stats.json 额外字段。
 const SORT_KEY_WANTS = 'wants';
-const STAT_KEY = 'lecture_stats_v1';   // 与 app.js 一致的本机统计键
 const UNKNOWN_YEAR = '其他';             // 讲座时间缺失时归入此类
 // 校区筛选顺序（与 sources.yaml / 首页一致）；空串代表"全部"
 const CAMPUSES = ['', '石牌', '大学城', '佛山', '汕尾', '校级'];

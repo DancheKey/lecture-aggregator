@@ -143,6 +143,9 @@ jobs:
             tests/js/app_time_placeholder.js
             tests/js/app_timezone.js
             tests/js/speaker_display.js
+            tests/js/app_data_stage_filter.js
+            tests/js/stat_key_single_source.js
+            tests/test_event_pages.py
             tests/test_main_water_gate.py
             tests/test_gate_source_base.py
             tests/test_poster_late_gate.py

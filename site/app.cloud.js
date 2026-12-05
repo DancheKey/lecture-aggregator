@@ -9,6 +9,10 @@
 // 安全模型：anon key 公开是 Supabase 的设计定位（同 reCAPTCHA site key），
 // 真正的闸门在数据库侧——RLS + RPC 增量函数内钳值域（见迁移 SQL 注释），
 // 前端只能 +/-1、写不了任意值；显示封顶在 app.social.js 的 capDisplay。
+//
+// 本机统计缓存键的单一事实源（2026-12-05）：首页、统计页、趋势页都加载本文件。
+// 此前 app.core.js 与 stats.js 各手抄一份，改一处忘另一处会让本机统计缓存静默分叉。
+const STAT_KEY = 'lecture_stats_v1';
 const LectureCloud = (function () {
     const REQUEST_TIMEOUT_MS = 8000;
     let configPromise = null;

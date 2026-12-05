@@ -1038,16 +1038,16 @@
 
   <!-- 前端分片：按依赖顺序 defer 加载，app.js 只做组装与挂载。
        插入顺序即执行顺序（defer 保证），新增分片须插在 app.js 之前。 -->
-  <script defer src="app.core.js?v=c55fc540e1"></script>
+  <script defer src="app.core.js?v=0679883cf2"></script>
   <script defer src="app.state.js?v=87aa4533cb"></script>
   <script defer src="app.computed.js?v=957ce2a34c"></script>
   <script defer src="app.display.js?v=802ce4ca0d"></script>
-  <script defer src="app.cloud.js?v=27c6be74db"></script>
+  <script defer src="app.cloud.js?v=01aab8af09"></script>
   <script defer src="app.social.js?v=4a5dc2c549"></script>
   <script defer src="app.calendar.js?v=9daf678249"></script>
   <script defer src="app.data.js?v=872a11d63e"></script>
   <script defer src="app.admin.js?v=6107dffa6d"></script>
-  <script defer src="app.js?v=44480907c9"></script>
+  <script defer src="app.js?v=6d168677c0"></script>
   <!-- footer-counter.js：Supabase 云端计数 + 5 分钟缓存防重复。
        必须置于 app.js（mount('#app')）之后执行，否则其写入的缓存值
        会随 Vue 重建 DOM 一起被摧毁，页脚退回显示「—」。 -->

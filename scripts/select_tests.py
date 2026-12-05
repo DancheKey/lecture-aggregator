@@ -80,7 +80,7 @@ GROUPS = [
      'tests': ['tests/test_frontend_schema.py', 'tests/test_frontend_consistency.py',
                'tests/test_venue_fold.py',
                'tests/test_module_compile.py', 'tests/test_env_flags.py',
-               'tests/test_site_assets.py']},
+               'tests/test_site_assets.py', 'tests/test_event_pages.py']},
     # server.py（含它镜像的前端派生逻辑；socket 超时用例使其偏重）
     {'name': 'server', 'pats': ['server.py'],
      'tests': ['tests/test_server.py', 'tests/test_frontend_consistency.py',

@@ -13,6 +13,7 @@
 运行：python scripts/generate_frontend_data.py
 """
 import hashlib
+import html
 import json
 import os
 import re
@@ -939,14 +940,12 @@ def write_visits_snapshot():
           f"累计 pv={payload['site_pv']}")
 
 
-def write_sitemap(updated_at):
+def write_sitemap(updated_at, event_paths=()):
     """生成 site/sitemap.xml（2026-10-20 批次 A：分享与可发现性）。
 
-    只有 3 个真实页面——讲座列表与筛选都是 SPA 内部状态、没有独立 URL，详情也不
-    单独成页。所以 sitemap 恒为 3 条，**别指望它带来收录量**：本站内容全在 JSON
-    里，百度不执行 JS，抓到的就是一个空壳 HTML（Google 能渲染 JS，但也要排队）。
-    它的实际作用只有两个：给搜索引擎一个「更新频率」信号；满足 Search Console /
-    Bing Webmaster 的 sitemap 提交入口。
+    2026-12-05 起不再是恒定 3 条：单场讲座落地页（site/e/*.html，含 JSON-LD Event）
+    也纳入站点地图，长尾搜索才有可索引的落点。列表与筛选仍是 SPA 内部状态，
+    没有独立 URL——这部分限制不变。
 
     ⚠ 必须写**绝对 URL 且带 /lecture-aggregator/ 子路径**：GitHub Pages 项目页挂
     在域名子路径下，写相对路径或漏掉子路径会被判为无效条目。
@@ -959,6 +958,7 @@ def write_sitemap(updated_at):
         ('stats.html', '0.8', 'daily'),
         ('visits-trend.html', '0.3', 'weekly'),
     ]
+    urls.extend((p, '0.6', 'weekly') for p in event_paths)
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path, prio, freq in urls:
@@ -1221,6 +1221,122 @@ def write_feeds(data, updated_at):
     print(f'[done] feed.xml / feed.ics: {len(rows)} 场（未来讲座，按时间升序）')
 
 
+# ---------- 单场讲座静态落地页 + JSON-LD Event（2026-12-05 SEO） ----------
+# SPA 内部状态没有独立 URL，百度不执行 JS → 3959 条讲座对搜索引擎基本不可见。
+# 为「未来 + 最近 90 天」的讲座各生成一个纯静态页：正文可被任意抓取器读取，
+# head 里的 Schema.org Event 让 Google 能出时间/地点/讲者的富媒体卡片。
+# 窗口外的旧页每次生成时清理，避免仓库无限膨胀。
+EVENT_WINDOW_DAYS = 90
+EVENT_DIR = os.path.join(ROOT, 'site', 'e')
+EVENT_FILE_RE = re.compile(r'[0-9a-f]{12}\.html')
+
+
+def _event_start_iso(rec):
+    """北京时间字面量 → ISO 8601；时间未知或格式异常返回 None（不出 Event 页）。"""
+    if rec.get('timeUnknown'):
+        return None
+    s = str(rec.get('lectureStart') or '')
+    m = re.match(r'^(\d{4}-\d{2}-\d{2})[ T](\d{2}):(\d{2})(?::\d{2})?$', s)
+    if not m:
+        return None
+    return f'{m.group(1)}T{m.group(2)}:{m.group(3)}:00+08:00'
+
+
+def _event_filename(rec):
+    # 计数键唯一（tests/js/count_key_uniqueness.js 有门禁），哈希后不含 ~ 等 URL 敏感字符
+    return hashlib.sha256(count_key(rec).encode('utf-8')).hexdigest()[:12] + '.html'
+
+
+def _event_page_html(rec, iso, page_url):
+    esc = html.escape
+    topic = (rec.get('topic') or rec.get('title') or '').strip() or '学术讲座'
+    speaker = (rec.get('speaker') or '').strip()
+    speaker_title = (rec.get('speakerTitle') or '').strip()
+    college = (rec.get('college') or '').strip()
+    location = (rec.get('location') or '').strip()
+    abstract = (rec.get('abstract') or '').strip()
+    source_url = rec.get('sourceUrl') or page_url
+
+    ld = {
+        '@context': 'https://schema.org',
+        '@type': 'Event',
+        'name': topic,
+        'startDate': iso,
+        'location': {'@type': 'Place', 'name': location or '待定'},
+        'url': source_url,
+    }
+    if speaker:
+        ld['performer'] = {'@type': 'Person', 'name': speaker}
+    if college:
+        ld['organizer'] = {'@type': 'Organization', 'name': college}
+    if abstract:
+        ld['description'] = abstract[:500]
+    # 数据来自外部网页：转义 '<' 防止摘要里的 </script> 打断 JSON-LD 块
+    ld_json = json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c')
+
+    who = speaker + (f'（{speaker_title}）' if speaker_title else '')
+    meta = ' · '.join(x for x in (iso.replace('T', ' ').replace('+08:00', ''),
+                                  location, who, college) if x)
+    body = (
+        f'<p class="meta">{esc(meta)}</p>'
+        + (f'<p>{esc(abstract)}</p>' if abstract else '')
+        + f'<p><a href="{esc(SITE_BASE_URL, quote=True)}">返回讲座列表</a>'
+        + (f' · <a href="{esc(source_url, quote=True)}" rel="nofollow">原始通知</a>'
+           if source_url != page_url else '')
+        + '</p>'
+    )
+    return (
+        '<!DOCTYPE html>\n<html lang="zh-CN">\n<head>\n'
+        '<meta charset="UTF-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        f'<title>{esc(topic)} · 木铎金声</title>\n'
+        f'<meta name="description" content="{esc(meta[:160], quote=True)}">\n'
+        f'<link rel="canonical" href="{esc(page_url, quote=True)}">\n'
+        '<meta property="og:type" content="article">\n'
+        f'<meta property="og:title" content="{esc(topic, quote=True)}">\n'
+        f'<meta property="og:url" content="{esc(page_url, quote=True)}">\n'
+        '<meta http-equiv="Content-Security-Policy" '
+        'content="default-src \'none\'; style-src \'unsafe-inline\'; '
+        'img-src \'self\' data:; base-uri \'none\'; form-action \'none\'">\n'
+        '<script type="application/ld+json">\n' + ld_json + '\n</script>\n'
+        '<style>body{font:16px/1.7 -apple-system,"Microsoft YaHei",sans-serif;'
+        'max-width:760px;margin:40px auto;padding:0 20px;color:#222}'
+        'h1{font-size:1.5rem}.meta{color:#666}</style>\n'
+        '</head>\n<body>\n<main>\n'
+        f'<h1>{esc(topic)}</h1>\n{body}\n'
+        '</main>\n</body>\n</html>\n'
+    )
+
+
+def write_event_pages(data, updated_at):
+    """生成静态 Event 页，返回供 sitemap 使用的相对路径列表。"""
+    os.makedirs(EVENT_DIR, exist_ok=True)
+    today = datetime.now(CST).date()
+    lo = (today - timedelta(days=EVENT_WINDOW_DAYS)).isoformat()
+    wanted = {}
+    for rec in data:
+        day = str(rec.get('lectureStart') or '')[:10]
+        iso = _event_start_iso(rec)
+        if not iso or day < lo:
+            continue
+        fname = _event_filename(rec)
+        wanted[fname] = (rec, iso)
+
+    for fname, (rec, iso) in wanted.items():
+        page_url = SITE_BASE_URL + 'e/' + fname
+        atomic_write_text(os.path.join(EVENT_DIR, fname),
+                          _event_page_html(rec, iso, page_url))
+
+    removed = 0
+    for fname in os.listdir(EVENT_DIR):
+        if EVENT_FILE_RE.fullmatch(fname) and fname not in wanted:
+            os.remove(os.path.join(EVENT_DIR, fname))
+            removed += 1
+    paths = sorted('e/' + f for f in wanted)
+    print(f'[done] 单场 Event 页: {len(paths)} 个（清理 {removed} 个窗口外旧页）')
+    return paths
+
+
 def main():
     warn_uncommitted_scripts()
     warn_stale_stamp_inputs()
@@ -1341,7 +1457,8 @@ def main():
     #   sourceUrl 这一个键，日历客户端按相同 UID 互相覆盖（#10）。
     #   两者条数恒为 1:1（with_unit 复制 dict、split_long_text 只摘长文本），
     #   排除名单过滤发生在派生之前，故 feed 的过滤口径不因换传参而改变。
-    write_sitemap(updated_at)
+    event_paths = write_event_pages(full_data, updated_at)
+    write_sitemap(updated_at, event_paths)
     write_feeds(full_data, updated_at)
 
 

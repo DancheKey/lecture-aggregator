@@ -137,7 +137,9 @@ const app = createApp({
       this.migrateCountKeys();
       if (newVal === 'full') this.bumpCount();
       if (oldVal === 'partial' && newVal === 'full') {
-        if (!this.query && !this.campus && !this.college && !this.year && !this.upcomingRange && !this.showLikedOnly && !this.showWantedOnly) {
+        // 无筛选判定统一走 computed.hasActiveFilter，避免此处再手抄一份维度白名单
+        // （2026-12-05：旧白名单漏了 5 维，导致这些筛选下 partial→full 页码处理分叉）
+        if (!this.hasActiveFilter) {
           // 无筛选时，full 数据已包含当前 50 条，保持页面不跳变
           return;
         }
