@@ -692,6 +692,7 @@ class TestFeeds(unittest.TestCase):
                 mock.patch.object(mod, 'write_visits_snapshot'), \
                 mock.patch.object(mod, 'warn_uncommitted_scripts'), \
                 mock.patch.object(mod, 'warn_stale_stamp_inputs'), \
+                mock.patch.object(mod, 'write_event_pages'), \
                 mock.patch.object(mod, 'write_feeds') as feeds:
             mod.main()
         feeds.assert_called_once_with([], '2026-11-26T08:00:00+08:00')
@@ -703,6 +704,7 @@ class TestFeeds(unittest.TestCase):
         with mock.patch.object(mod, 'write_visits_snapshot'), \
                 mock.patch.object(mod, 'warn_uncommitted_scripts'), \
                 mock.patch.object(mod, 'warn_stale_stamp_inputs'), \
+                mock.patch.object(mod, 'write_event_pages'), \
                 mock.patch.object(mod, 'load_lectures', side_effect=ValueError('bad json')), \
                 mock.patch.object(mod, 'write_feeds') as feeds:
             with self.assertRaises(ValueError):
@@ -764,7 +766,8 @@ class TestFeeds(unittest.TestCase):
              mock.patch.object(mod, 'write_detail_chunks', noop), \
              mock.patch.object(mod, 'stamp_script_version', noop), \
              mock.patch.object(mod, 'write_sitemap', noop), \
-             mock.patch.object(mod, 'write_feeds', spy):
+             mock.patch.object(mod, 'write_feeds', spy), \
+             mock.patch.object(mod, 'write_event_pages', noop):
             mod.main()
 
         data = delivered.get('data')

@@ -551,6 +551,7 @@ class ChunkVersioningTest(unittest.TestCase):
                 write_visits_snapshot=mock.Mock(),
                 write_sitemap=mock.Mock(),
                 write_feeds=mock.Mock(),
+                write_event_pages=mock.Mock(),
                 stamp_script_version=mock.Mock(),
                 write_detail_chunks=detail_writer,
                 write_chunks=chunk_writer):

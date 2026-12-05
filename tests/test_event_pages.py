@@ -114,6 +114,29 @@ class EventPagesTest(unittest.TestCase):
         self.assertIn("replace('<', '\\\\u003c')", src,
                       'JSON-LD 缺少 < 转义，外部数据里的 </script> 会打断结构化数据')
 
+    def test_07_调用生成器的测试必须隔离事件页写入(self):
+        """2026-12-05 事故：一致性测试调 gen.main() 未 mock write_event_pages，
+        用一条假数据清空了真实 site/e/ 的 169 个事件页，deploy 上传后公网全 404。
+        门禁：凡调用生成器 main() 的测试函数，必须同时隔离 write_event_pages。"""
+        import ast
+        bad = []
+        for path in sorted(glob.glob(os.path.join(ROOT, 'tests', '*.py'))):
+            src = read_text(path)
+            tree = ast.parse(src)
+            for fn in (n for n in ast.walk(tree)
+                       if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))):
+                body = ast.get_source_segment(src, fn) or ''
+                calls_main = any(
+                    isinstance(n, ast.Call)
+                    and isinstance(n.func, ast.Attribute)
+                    and n.func.attr == 'main'
+                    and isinstance(n.func.value, ast.Name)
+                    and n.func.value.id in ('gen', 'mod')
+                    for n in ast.walk(fn))
+                if calls_main and 'write_event_pages' not in body:
+                    bad.append(f'{os.path.basename(path)}:{fn.lineno} {fn.name}')
+        self.assertEqual(bad, [], '以下测试调用生成器 main() 却未隔离事件页写入: ' + str(bad))
+
 
 if __name__ == '__main__':
     unittest.main()
