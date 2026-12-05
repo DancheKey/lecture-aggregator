@@ -8,26 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261205/8917.html@danchekey.github.io
-DTSTAMP:20261205T022207Z
-DTSTART:20261205T063000Z
-DTEND:20261205T073000Z
-SUMMARY:勷勤数学•专家报告-吴楚芬｜Sharp minimal wave speed i
- n a nonlocal lattice nutrient-prey-predator system with nutrient recyclin
- g and mixotrophy
-LOCATION:数科院东楼401
-DESCRIPTION:题目：Sharp minimal wave speed in a nonlocal lattice nutrie
- nt-prey-predator system with nutrient recycling and mixotrophy\n主讲：
- 吴楚芬（佛山大学）\n地点：数科院东楼401\n主办：数学
- 科学学院
-URL:http://maths.scnu.edu.cn/a/20261205/8917.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261205/8918.html@danchekey.github.io
 DTSTAMP:20261205T022207Z
 DTSTART:20261205T073000Z
