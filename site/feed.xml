@@ -5,24 +5,13 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:17:03 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:22:07 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>勷勤数学•领军学者报告-吕广世｜The Product of Intersecting FamiliesOn the Hardy-Littlewood-Chowla conjecture</title>
-      <link>http://maths.scnu.edu.cn/a/20261205/8915.html</link>
-      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8915.html</guid>
-      <pubDate>Sat, 05 Dec 2026 06:39:56 +0800</pubDate>
-      <category>数学科学学院</category>
-      <description>题目：The Product of Intersecting FamiliesOn the Hardy-Littlewood-Chowla conjecture
-主讲：吕广世（山东大学）
-地点：数科院东楼401
-主办：数学科学学院</description>
-    </item>
     <item>
       <title>勷勤数学•专家报告-吴楚芬｜Sharp minimal wave speed in a nonlocal lattice nutrient-prey-predator system with nutrient recycling and mixotrophy</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8917.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8917.html</guid>
-      <pubDate>Sat, 05 Dec 2026 06:42:06 +0800</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:37:00 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Sharp minimal wave speed in a nonlocal lattice nutrient-prey-predator system with nutrient recycling and mixotrophy
 主讲：吴楚芬（佛山大学）
@@ -33,7 +22,7 @@
       <title>勷勤数学•专家报告-谢佳佑｜Global existence of weak solutions to a parabolic attraction-repulsion chemotaxis model in three dimensions</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8918.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8918.html</guid>
-      <pubDate>Sat, 05 Dec 2026 06:42:48 +0800</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:03:00 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Global existence of weak solutions to a parabolic attraction-repulsion chemotaxis model in three dimensions
 主讲：谢佳佑（中山大学）
@@ -44,7 +33,7 @@
       <title>勷勤数学•专家报告-罗永｜Estimates on lifespan of semi-linear heat equations</title>
       <link>http://maths.scnu.edu.cn/a/20261205/8919.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261205/8919.html</guid>
-      <pubDate>Sat, 05 Dec 2026 06:51:03 +0800</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:08:00 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Estimates on lifespan of semi-linear heat equations
 主讲：罗永（吉林大学）
@@ -88,7 +77,7 @@
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Sat, 05 Dec 2026 06:18:17 +0800</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:23:21 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）
