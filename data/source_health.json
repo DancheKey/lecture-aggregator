@@ -2,15 +2,6 @@
   "history": [
     {
       "date": "2026-11-18",
-      "checkedAt": "2026-11-18T15:35:12+08:00",
-      "totalUrls": 61,
-      "failCount": 0,
-      "suspectCount": 0,
-      "unconfiguredCount": 1,
-      "failedKeys": []
-    },
-    {
-      "date": "2026-11-18",
       "checkedAt": "2026-11-18T22:01:00+08:00",
       "totalUrls": 61,
       "failCount": 0,
@@ -539,9 +530,20 @@
       "suspectCount": 0,
       "unconfiguredCount": 1,
       "failedKeys": []
+    },
+    {
+      "date": "2026-12-07",
+      "checkedAt": "2026-12-07T16:24:38+08:00",
+      "totalUrls": 61,
+      "failCount": 1,
+      "suspectCount": 0,
+      "unconfiguredCount": 1,
+      "failedKeys": [
+        "http://iashss.scnu.edu.cn/xinwengonggao/tongzhigonggao/"
+      ]
     }
   ],
-  "lastCheckedAt": "2026-12-07T06:49:39+08:00",
+  "lastCheckedAt": "2026-12-07T16:24:38+08:00",
   "lastResults": [
     {
       "source": "教育科学学院",
@@ -974,8 +976,8 @@
       "source": "人文社会科学高等研究院",
       "campus": "校级",
       "url": "http://iashss.scnu.edu.cn/xinwengonggao/tongzhigonggao/",
-      "status": "ok",
-      "detail": "HTTP 200"
+      "status": "error",
+      "detail": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     }
   ]
 }

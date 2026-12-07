@@ -1,4 +1,10 @@
 {
-  "last_scrape": "2026-12-07T06:42:14+08:00",
-  "mode": "incremental"
+  "mode": "incremental",
+  "attempted_at": "2026-12-07T16:23:21+08:00",
+  "failed_sources": [
+    "环境研究院: 列表页取回失败 1/2（首个：http://seri.scnu.edu.cn/Resources_CN/xueshujiangzuo/）",
+    "国际交流合作处: 推导翻页页取回失败 1 页（首个：http://io.scnu.edu.cn/Notice/14.html）",
+    "图书馆: 推导翻页页取回失败 1 页（首个：https://lib.scnu.edu.cn/news/zuixingonggao/27.html）"
+  ],
+  "last_scrape": "2026-12-07T06:42:14+08:00"
 }

@@ -8,17 +8,40 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:https://physics.scnu.edu.cn/a/20261204/13449.html@danchekey.github.io
-DTSTAMP:20261205T022207Z
-DTSTART:20261207T063000Z
-DTEND:20261207T073000Z
-SUMMARY:物理学院学术报告（第67期）澳门科学馆秘书长黄
- 逸恒｜跨越场域的科学赋权:澳门科学馆"馆校合作"模式
-LOCATION:理6栋320
-DESCRIPTION:题目：跨越场域的科学赋权:澳门科学馆"馆校合
- 作"模式\n主讲：黄逸恒（澳门科学馆秘书长）\n地点：
- 理6栋320\n主办：物理学院
-URL:https://physics.scnu.edu.cn/a/20261204/13449.html
+UID:http://life.scnu.edu.cn/a/20261207/6881.html@danchekey.github.io
+DTSTAMP:20261207T082321Z
+DTSTART:20261208T070000Z
+DTEND:20261208T080000Z
+SUMMARY:学术讲座：复杂体系世纪生命医学研究范式转换的
+ 必然性和内涵:我的思考和知行合一｜复杂体系世纪生命
+ 医学研究范式转换的必然性和内涵：我的思考和知行合
+ 一
+LOCATION:昆虫所110会议室
+DESCRIPTION:题目：复杂体系世纪生命医学研究范式转换的
+ 必然性和内涵：我的思考和知行合一\n主讲：朱景德（"
+ 集智同行动议"发起人）\n地点：昆虫所110会议室\n主办
+ ：生命科学学院
+URL:http://life.scnu.edu.cn/a/20261207/6881.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:https://em.scnu.edu.cn/a/20261210/11291.html@danchekey.github.io
+DTSTAMP:20261207T082321Z
+DTSTART:20261210T043000Z
+DTEND:20261210T053000Z
+SUMMARY:华师经英seminar第71期｜Ex-Ante Identification of Value-Dest
+ roying Related Party Transactions: A Multimodal Multiple Instance Learnin
+ g Approach
+LOCATION:文2栋301会议室
+DESCRIPTION:题目：Ex-Ante Identification of Value-Destroying Related Pa
+ rty Transactions: A Multimodal Multiple Instance Learning Approach\n主
+ 讲：彭则之（华南师范大学经济与管理学院）\n地点：
+ 文2栋301会议室\n主办：经济与管理学院
+URL:https://em.scnu.edu.cn/a/20261210/11291.html
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -27,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://skc.scnu.edu.cn/a/20261106/1125.html@danchekey.github.io
-DTSTAMP:20261205T022207Z
+DTSTAMP:20261207T082321Z
 DTSTART:20261210T060000Z
 DTEND:20261210T070000Z
 SUMMARY:华南师范大学砺儒讲坛第149讲： 预测人口的空间
@@ -44,8 +67,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:https://em.scnu.edu.cn/a/20261210/11290.html@danchekey.github.io
+DTSTAMP:20261207T082321Z
+DTSTART:20261210T060000Z
+DTEND:20261210T070000Z
+SUMMARY:华师经管学术讲座第559期（经济）｜一万年来中国
+ 人年寿的变迁
+LOCATION:大学城校园文二栋536国际学术报告厅
+DESCRIPTION:题目：一万年来中国人年寿的变迁\n主讲：彭凯
+ 翔（武汉大学经济与管理学院）\n地点：大学城校园文
+ 二栋536国际学术报告厅\n主办：经济与管理学院
+URL:https://em.scnu.edu.cn/a/20261210/11290.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261203/588.html@danchekey.github.io
-DTSTAMP:20261205T022207Z
+DTSTAMP:20261207T082321Z
 DTSTART:20261214T020000Z
 DTEND:20261214T030000Z
 SUMMARY:郑阳恒——Migdal效应直接观测和暗物质探测｜Migdal
@@ -62,8 +103,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:https://em.scnu.edu.cn/a/20261214/11292.html@danchekey.github.io
+DTSTAMP:20261207T082321Z
+DTSTART:20261214T063000Z
+DTEND:20261214T073000Z
+SUMMARY:华师经管实务讲座第107期（会计）｜如何求职突破
+ ——招聘面试技巧分享
+LOCATION:文二栋536国际学术报告厅
+DESCRIPTION:题目：如何求职突破——招聘面试技巧分享\n主
+ 讲：赵昆（广州云擎信息咨询有限公司）\n地点：文二
+ 栋536国际学术报告厅\n主办：经济与管理学院
+URL:https://em.scnu.edu.cn/a/20261214/11292.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8898.html@danchekey.github.io
-DTSTAMP:20261205T022207Z
+DTSTAMP:20261207T082321Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:勷勤数学•专家报告-杨绮云｜Dimensional reduction for 

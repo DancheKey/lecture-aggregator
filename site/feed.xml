@@ -5,18 +5,29 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:22:07 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:23:21 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>物理学院学术报告（第67期）澳门科学馆秘书长黄逸恒｜跨越场域的科学赋权:澳门科学馆&quot;馆校合作&quot;模式</title>
-      <link>https://physics.scnu.edu.cn/a/20261204/13449.html</link>
-      <guid isPermaLink="false">https://physics.scnu.edu.cn/a/20261204/13449.html</guid>
-      <pubDate>Fri, 04 Dec 2026 09:20:00 +0800</pubDate>
-      <category>物理学院</category>
-      <description>题目：跨越场域的科学赋权:澳门科学馆&quot;馆校合作&quot;模式
-主讲：黄逸恒（澳门科学馆秘书长）
-地点：理6栋320
-主办：物理学院</description>
+      <title>学术讲座：复杂体系世纪生命医学研究范式转换的必然性和内涵:我的思考和知行合一｜复杂体系世纪生命医学研究范式转换的必然性和内涵：我的思考和知行合一</title>
+      <link>http://life.scnu.edu.cn/a/20261207/6881.html</link>
+      <guid isPermaLink="false">http://life.scnu.edu.cn/a/20261207/6881.html</guid>
+      <pubDate>Mon, 07 Dec 2026 15:06:00 +0800</pubDate>
+      <category>生命科学学院</category>
+      <description>题目：复杂体系世纪生命医学研究范式转换的必然性和内涵：我的思考和知行合一
+主讲：朱景德（&quot;集智同行动议&quot;发起人）
+地点：昆虫所110会议室
+主办：生命科学学院</description>
+    </item>
+    <item>
+      <title>华师经英seminar第71期｜Ex-Ante Identification of Value-Destroying Related Party Transactions: A Multimodal Multiple Instance Learning Approach</title>
+      <link>https://em.scnu.edu.cn/a/20261210/11291.html</link>
+      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261210/11291.html</guid>
+      <pubDate>Mon, 07 Dec 2026 15:40:30 +0800</pubDate>
+      <category>经济与管理学院</category>
+      <description>题目：Ex-Ante Identification of Value-Destroying Related Party Transactions: A Multimodal Multiple Instance Learning Approach
+主讲：彭则之（华南师范大学经济与管理学院）
+地点：文2栋301会议室
+主办：经济与管理学院</description>
     </item>
     <item>
       <title>华南师范大学砺儒讲坛第149讲： 预测人口的空间分布——跨越10年的Zipf’s Law研究（陆铭教授）</title>
@@ -30,6 +41,17 @@
 主办：社会科学处</description>
     </item>
     <item>
+      <title>华师经管学术讲座第559期（经济）｜一万年来中国人年寿的变迁</title>
+      <link>https://em.scnu.edu.cn/a/20261210/11290.html</link>
+      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261210/11290.html</guid>
+      <pubDate>Mon, 07 Dec 2026 16:16:08 +0800</pubDate>
+      <category>经济与管理学院</category>
+      <description>题目：一万年来中国人年寿的变迁
+主讲：彭凯翔（武汉大学经济与管理学院）
+地点：大学城校园文二栋536国际学术报告厅
+主办：经济与管理学院</description>
+    </item>
+    <item>
       <title>郑阳恒——Migdal效应直接观测和暗物质探测｜Migdal 效应直接观测和暗物质探测</title>
       <link>http://iqm.scnu.edu.cn/a/20261203/588.html</link>
       <guid isPermaLink="false">http://iqm.scnu.edu.cn/a/20261203/588.html</guid>
@@ -41,10 +63,21 @@
 主办：量子物质研究院</description>
     </item>
     <item>
+      <title>华师经管实务讲座第107期（会计）｜如何求职突破——招聘面试技巧分享</title>
+      <link>https://em.scnu.edu.cn/a/20261214/11292.html</link>
+      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261214/11292.html</guid>
+      <pubDate>Mon, 07 Dec 2026 16:08:41 +0800</pubDate>
+      <category>经济与管理学院</category>
+      <description>题目：如何求职突破——招聘面试技巧分享
+主讲：赵昆（广州云擎信息咨询有限公司）
+地点：文二栋536国际学术报告厅
+主办：经济与管理学院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Sat, 05 Dec 2026 09:23:21 +0800</pubDate>
+      <pubDate>Mon, 07 Dec 2026 15:24:35 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）
