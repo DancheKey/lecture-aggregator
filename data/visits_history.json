@@ -961,13 +961,13 @@
     },
     {
       "date": "2026-12-09",
-      "capturedAt": "2026-12-09T00:45:31+08:00",
-      "site_pv": 2228,
+      "capturedAt": "2026-12-09T09:53:28+08:00",
+      "site_pv": 2229,
       "site_uv": null,
       "page_pv": null,
       "page_uv": null,
       "uv_delta": null,
-      "pv_delta": 1,
+      "pv_delta": 2,
       "note": ""
     }
   ]
