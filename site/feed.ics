@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261209/8933.html@danchekey.github.io
-DTSTAMP:20261208T110019Z
-DTSTART:20261209T023000Z
-DTEND:20261209T033000Z
-SUMMARY:勷勤数学•杰出学者报告-苗长兴｜从旋针游戏到
- 世纪难题-Kakeya猜想的百年征程
-LOCATION:数科院东楼401
-DESCRIPTION:题目：从旋针游戏到世纪难题-Kakeya猜想的百年
- 征程\n主讲：苗长兴（北京科技大学）\n地点：数科院东
- 楼401\n主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261209/8933.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261210/11291.html@danchekey.github.io
 DTSTAMP:20261208T110019Z
 DTSTART:20261210T043000Z
