@@ -5,29 +5,29 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:19:07 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:33:28 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>华南师范大学砺儒讲坛第149讲： 预测人口的空间分布——跨越10年的Zipf’s Law研究（陆铭教授）</title>
-      <link>http://skc.scnu.edu.cn/a/20261106/1125.html</link>
-      <guid isPermaLink="false">http://skc.scnu.edu.cn/a/20261106/1125.html</guid>
-      <pubDate>Fri, 06 Nov 2026 15:47:00 +0800</pubDate>
-      <category>社会科学处</category>
-      <description>题目：预测人口的空间分布——跨越10年的Zipf’s Law研究
-主讲：陆铭（北京师范大学）
-地点：大学城校园文二栋536国际学术报告厅
-主办：社会科学处</description>
+      <title>勷勤数学•专家报告-王宏玉｜On the D^+ operator on higher-dimensional almost Kähler manifolds</title>
+      <link>http://maths.scnu.edu.cn/a/20261211/8937.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261211/8937.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:26:03 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：On the D^+ operator on higher-dimensional almost Kähler manifolds
+主讲：王宏玉（扬州大学）
+地点：数科院东楼401
+主办：数学科学学院</description>
     </item>
     <item>
-      <title>华师经管学术讲座第559期（经济）｜一万年来中国人年寿的变迁</title>
-      <link>https://em.scnu.edu.cn/a/20261210/11290.html</link>
-      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261210/11290.html</guid>
-      <pubDate>Thu, 10 Dec 2026 14:11:54 +0800</pubDate>
-      <category>经济与管理学院</category>
-      <description>题目：一万年来中国人年寿的变迁
-主讲：彭凯翔（武汉大学经济与管理学院）
-地点：大学城校园文二栋536国际学术报告厅
-主办：经济与管理学院</description>
+      <title>勷勤数学•专家报告-王侃｜On closed almost complex four-manifolds</title>
+      <link>http://maths.scnu.edu.cn/a/20261211/8936.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261211/8936.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:18:39 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：On closed almost complex four-manifolds
+主讲：王侃（复旦大学）
+地点：数科院东楼401
+主办：数学科学学院</description>
     </item>
     <item>
       <title>郑阳恒——Migdal效应直接观测和暗物质探测｜Migdal 效应直接观测和暗物质探测</title>
@@ -44,7 +44,7 @@
       <title>勷勤数学•专家报告-朱苗苗｜Analysis of solution spaces for some geometric PDEs</title>
       <link>http://maths.scnu.edu.cn/a/20261214/8935.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261214/8935.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:25:19 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:39:40 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Analysis of solution spaces for some geometric PDEs
 主讲：朱苗苗（上海交通大学）
@@ -55,7 +55,7 @@
       <title>华师经管实务讲座第107期（会计）｜如何求职突破——招聘面试技巧分享</title>
       <link>https://em.scnu.edu.cn/a/20261214/11292.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261214/11292.html</guid>
-      <pubDate>Thu, 10 Dec 2026 14:04:27 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 22:18:48 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：如何求职突破——招聘面试技巧分享
 主讲：赵昆（广州云擎信息咨询有限公司）
@@ -77,7 +77,7 @@
       <title>勷勤数学•专家报告-李善鹏｜纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模</title>
       <link>http://maths.scnu.edu.cn/a/20261215/8934.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261215/8934.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:55:30 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 22:09:51 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模
 主讲：李善鹏（北师香港浸会大学）
@@ -99,7 +99,7 @@
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Thu, 10 Dec 2026 13:20:21 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:34:42 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）

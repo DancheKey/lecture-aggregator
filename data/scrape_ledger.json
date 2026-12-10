@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T06:19:07+00:00",
+  "updatedAt": "2026-12-10T14:33:28+00:00",
   "ttlDays": 180,
   "note": "被拒 URL 台账：抓过且判定不入库（新闻报道/回溯稿/历史旧讲座）的详情页，增量轮 fetch 前直接跳过，避免每轮重复抓取。SCNU_LEDGER_SKIP=0 可临时关闭。",
   "entries": {
@@ -1863,6 +1863,11 @@
       "v": "old",
       "d": "",
       "t": "2026-12-02"
+    },
+    "http://maths.scnu.edu.cn/a/20261210/8938.html": {
+      "v": "rejected",
+      "d": "2026-12-10",
+      "t": "2026-12-10"
     },
     "http://maths.scnu.edu.cn/a/20261220/8898.html": {
       "v": "rejected",
