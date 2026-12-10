@@ -5,19 +5,8 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:00:19 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:19:07 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>华师经英seminar第71期｜Ex-Ante Identification of Value-Destroying Related Party Transactions: A Multimodal Multiple Instance Learning Approach</title>
-      <link>https://em.scnu.edu.cn/a/20261210/11291.html</link>
-      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261210/11291.html</guid>
-      <pubDate>Tue, 08 Dec 2026 18:17:28 +0800</pubDate>
-      <category>经济与管理学院</category>
-      <description>题目：Ex-Ante Identification of Value-Destroying Related Party Transactions: A Multimodal Multiple Instance Learning Approach
-主讲：彭则之（华南师范大学经济与管理学院）
-地点：文2栋301会议室
-主办：经济与管理学院</description>
-    </item>
     <item>
       <title>华南师范大学砺儒讲坛第149讲： 预测人口的空间分布——跨越10年的Zipf’s Law研究（陆铭教授）</title>
       <link>http://skc.scnu.edu.cn/a/20261106/1125.html</link>
@@ -33,7 +22,7 @@
       <title>华师经管学术讲座第559期（经济）｜一万年来中国人年寿的变迁</title>
       <link>https://em.scnu.edu.cn/a/20261210/11290.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261210/11290.html</guid>
-      <pubDate>Tue, 08 Dec 2026 18:53:06 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 14:11:54 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：一万年来中国人年寿的变迁
 主讲：彭凯翔（武汉大学经济与管理学院）
@@ -55,7 +44,7 @@
       <title>勷勤数学•专家报告-朱苗苗｜Analysis of solution spaces for some geometric PDEs</title>
       <link>http://maths.scnu.edu.cn/a/20261214/8935.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261214/8935.html</guid>
-      <pubDate>Tue, 08 Dec 2026 18:06:31 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 13:25:19 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Analysis of solution spaces for some geometric PDEs
 主讲：朱苗苗（上海交通大学）
@@ -66,7 +55,7 @@
       <title>华师经管实务讲座第107期（会计）｜如何求职突破——招聘面试技巧分享</title>
       <link>https://em.scnu.edu.cn/a/20261214/11292.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261214/11292.html</guid>
-      <pubDate>Tue, 08 Dec 2026 18:45:39 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 14:04:27 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：如何求职突破——招聘面试技巧分享
 主讲：赵昆（广州云擎信息咨询有限公司）
@@ -74,10 +63,21 @@
 主办：经济与管理学院</description>
     </item>
     <item>
+      <title>顾嘉荫——Scattering entanglement entropy between one particle species and the others</title>
+      <link>http://iqm.scnu.edu.cn/a/20261210/593.html</link>
+      <guid isPermaLink="false">http://iqm.scnu.edu.cn/a/20261210/593.html</guid>
+      <pubDate>Thu, 10 Dec 2026 10:06:00 +0800</pubDate>
+      <category>量子物质研究院</category>
+      <description>题目：Scattering entanglement entropy between one particle species and the others
+主讲：Jiayin Gu（Fudan University）
+地点：理8栋230会议室
+主办：量子物质研究院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-李善鹏｜纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模</title>
       <link>http://maths.scnu.edu.cn/a/20261215/8934.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261215/8934.html</guid>
-      <pubDate>Tue, 08 Dec 2026 18:36:42 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 13:55:30 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模
 主讲：李善鹏（北师香港浸会大学）
@@ -85,10 +85,21 @@
 主办：数学科学学院</description>
     </item>
     <item>
+      <title>尹航——From Symmetries to Asymmetries——Testing Fundamental Physics at LHCb</title>
+      <link>http://iqm.scnu.edu.cn/a/20261210/594.html</link>
+      <guid isPermaLink="false">http://iqm.scnu.edu.cn/a/20261210/594.html</guid>
+      <pubDate>Thu, 10 Dec 2026 10:15:00 +0800</pubDate>
+      <category>量子物质研究院</category>
+      <description>题目：From Symmetries to Asymmetries——Testing Fundamental Physics at LHCb
+主讲：尹航（华中师范大学）
+地点：理8栋118学术报告厅
+主办：量子物质研究院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Tue, 08 Dec 2026 18:01:33 +0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 13:20:21 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）
