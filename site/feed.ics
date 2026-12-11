@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261211/8936.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
-DTSTART:20261211T073000Z
-DTEND:20261211T083000Z
-SUMMARY:勷勤数学•专家报告-王侃｜On closed almost complex four
- -manifolds
-LOCATION:数科院东楼401
-DESCRIPTION:题目：On closed almost complex four-manifolds\n主讲：王
- 侃（复旦大学）\n地点：数科院东楼401\n主办：数学科学
- 学院
-URL:http://maths.scnu.edu.cn/a/20261211/8936.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261203/588.html@danchekey.github.io
 DTSTAMP:20261211T081531Z
 DTSTART:20261214T020000Z
