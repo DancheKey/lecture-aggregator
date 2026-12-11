@@ -2,1069 +2,1105 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/stats.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/visits-trend.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/006c957dc248.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/0182a98a8e1b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/0239a2ba01bf.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/05dd5d5fd034.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/062c118a3b4b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/064c088bba5b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/064f2309000b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://danchekey.github.io/lecture-aggregator/e/073212e9d0c6.html</loc>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/07be636bcfe6.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://danchekey.github.io/lecture-aggregator/e/0904171ec666.html</loc>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/0b73fb68ba27.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/0c04e32df16b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/0e038e8568ed.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/0f234e1151fc.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/0f271e534266.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/107fbbaf9994.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/131d6025b0fa.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/17dba22699c0.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/18699b4d90d3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/1b94fa76bb7d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/1ba4db3b1d39.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/1c734ead7cc9.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/1e4e05c79c09.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/1f28ec9e230c.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/2054eccb25ff.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/211afd352465.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/22c0b6e71b43.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/231b74ca1368.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/299dc75d1abb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/2a6af0493cd3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/2ad85b9121c7.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/2ba9f1b28f6d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/2bae59f598d2.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/2eaf46e0318d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/31a9599e9713.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/321547e21af1.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://danchekey.github.io/lecture-aggregator/e/32c3a4e4012c.html</loc>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/34485afaddf2.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/38a5f7291a6d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/3a83c4a57e14.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/3dbdf0086a29.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/3dca43d0ecdb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/3ec329f628e5.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/3f1212658191.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/3f67711f8bf3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/3f6b3a20ab07.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/447fd20e02d1.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/449f4fabb4e9.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/45d824367889.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/4606d5a97e8f.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/4694b914a12f.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/4731d44003e3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/4bbe3c221606.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/4d3026cd9f6d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/4d9ac70179ae.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/56ef5993cea6.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/5710b0b549cb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://danchekey.github.io/lecture-aggregator/e/584d76fdc95e.html</loc>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/5be749b3c0dc.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/6220efccfce9.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/627efc02f011.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/642c7c2b8cf8.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/664b64dd64ba.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/664b84af3eda.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/68cd93bd12e0.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/6b99e71c8d9c.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/6c42568218d3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/6d1559761b28.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/6d16775365fc.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/6d73e3008ca0.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/6e94724d34c7.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/704b2f54aa40.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/725e713b3b1c.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/72ccebde66fb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/73177ad1e725.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/74d5e473da13.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/76082f6a143d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/76974befcee3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/774e9fd32944.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/775eafe5fdc7.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/7a2fa7344f03.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/7ae224c88d5e.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/7c7739920aae.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/7ce9ec6cfb6f.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/802bb861ee05.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/856c219fd6aa.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/87108007084d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/892cd530750b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/89a5eef3fb96.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/8a02762a1273.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/8b5ae7dc32ba.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/8b6427ab58e1.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/8b6e94265147.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/8e773798c329.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://danchekey.github.io/lecture-aggregator/e/95d0bf1dd7b1.html</loc>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/967e70f87458.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/969aa6fe13a3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/96c7e6553ecc.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/987ddb699b48.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/99ff1a9388fc.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/9ab17bc5ce80.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/9d1d626700fa.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/9d81f0a2e2b2.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/9ef43a29feca.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/9fc3a69f3aed.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/a051b186be45.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/a0e606e18a90.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/a0e9665bc7f5.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/a2f2f6ad3c17.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/a3628460eb52.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/a455ec89ea63.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/a5341da21262.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/aa64d21b0d50.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/aa707ed78688.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/aa92af17513e.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ab095853059b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ac707149aab4.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ad002ee0d44e.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/af15afef0272.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/af8f8ae2ce9b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/b1ad878ce697.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/b2bba6e053fb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/b2ca57f60aa8.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/b6856db3cf00.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/b6e15ea64679.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/b96367752b2b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/bce064abd4eb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/bce09e75fd73.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/bea115ae4d5a.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/bfb0b3c460e3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/bfcb67f70e91.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c055e45bb88e.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c0db06e2c4d2.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c1ec3098e8df.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c30b633f548b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c36bfd9bd79e.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c627f153e7c7.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c6299488e069.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c64b3b4c34eb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c670c07b8699.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c68ae0a1991b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c84f493bd1c9.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c8dbdd3ae936.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c955b7d38787.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/c99a89256bf2.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ca5078d39ba9.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://danchekey.github.io/lecture-aggregator/e/cc940d5429d6.html</loc>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ccdb02439d21.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/cce6589f1aaa.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/cde6451a2741.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d06d2fc559c7.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d1a47bc6daa5.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d335e5454a6d.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d414a0808ed4.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d4ecb6833fd8.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d59be2e02e2b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d9613e49ba6f.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/d9bec0a6f675.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/dc378ace732a.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/dd6750eef472.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e023b9640fd4.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e0ad678ec795.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e2cb941630cb.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e2cbbde49473.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e2ed36cb71d0.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e754e07f2c78.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e7e599cff45a.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/e930b8934e1e.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ec405ae8bec0.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ecefbf5a1231.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/ee0b9612fa1b.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/f1a4e0e10265.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/f288442988f5.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/f2c3328d2838.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/f5e43599a0f6.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/f7c224867aa4.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/f7d5e15d029f.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/fa7e9bba7e0f.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/fb3a71891c2f.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/fcd6b938bb95.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://danchekey.github.io/lecture-aggregator/e/fe5ebdd5d1e3.html</loc>
-    <lastmod>2026-12-10T22:33:28+08:00</lastmod>
+    <lastmod>2026-12-11T16:15:31+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

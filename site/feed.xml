@@ -5,24 +5,13 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:33:28 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:15:31 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>勷勤数学•专家报告-王宏玉｜On the D^+ operator on higher-dimensional almost Kähler manifolds</title>
-      <link>http://maths.scnu.edu.cn/a/20261211/8937.html</link>
-      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261211/8937.html</guid>
-      <pubDate>Thu, 10 Dec 2026 22:26:03 +0800</pubDate>
-      <category>数学科学学院</category>
-      <description>题目：On the D^+ operator on higher-dimensional almost Kähler manifolds
-主讲：王宏玉（扬州大学）
-地点：数科院东楼401
-主办：数学科学学院</description>
-    </item>
     <item>
       <title>勷勤数学•专家报告-王侃｜On closed almost complex four-manifolds</title>
       <link>http://maths.scnu.edu.cn/a/20261211/8936.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261211/8936.html</guid>
-      <pubDate>Thu, 10 Dec 2026 22:18:39 +0800</pubDate>
+      <pubDate>Fri, 11 Dec 2026 09:59:00 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：On closed almost complex four-manifolds
 主讲：王侃（复旦大学）
@@ -44,7 +33,7 @@
       <title>勷勤数学•专家报告-朱苗苗｜Analysis of solution spaces for some geometric PDEs</title>
       <link>http://maths.scnu.edu.cn/a/20261214/8935.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261214/8935.html</guid>
-      <pubDate>Thu, 10 Dec 2026 21:39:40 +0800</pubDate>
+      <pubDate>Fri, 11 Dec 2026 15:21:43 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Analysis of solution spaces for some geometric PDEs
 主讲：朱苗苗（上海交通大学）
@@ -55,7 +44,7 @@
       <title>华师经管实务讲座第107期（会计）｜如何求职突破——招聘面试技巧分享</title>
       <link>https://em.scnu.edu.cn/a/20261214/11292.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261214/11292.html</guid>
-      <pubDate>Thu, 10 Dec 2026 22:18:48 +0800</pubDate>
+      <pubDate>Fri, 11 Dec 2026 16:00:51 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：如何求职突破——招聘面试技巧分享
 主讲：赵昆（广州云擎信息咨询有限公司）
@@ -77,12 +66,34 @@
       <title>勷勤数学•专家报告-李善鹏｜纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模</title>
       <link>http://maths.scnu.edu.cn/a/20261215/8934.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261215/8934.html</guid>
-      <pubDate>Thu, 10 Dec 2026 22:09:51 +0800</pubDate>
+      <pubDate>Fri, 11 Dec 2026 15:51:54 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模
 主讲：李善鹏（北师香港浸会大学）
 地点：数科院东楼401
 主办：数学科学学院</description>
+    </item>
+    <item>
+      <title>何敏熙——Geometry, Unitarity, and Predicitivity of Inflation</title>
+      <link>http://iqm.scnu.edu.cn/a/20261211/595.html</link>
+      <guid isPermaLink="false">http://iqm.scnu.edu.cn/a/20261211/595.html</guid>
+      <pubDate>Fri, 11 Dec 2026 14:47:00 +0800</pubDate>
+      <category>量子物质研究院</category>
+      <description>题目：Geometry, Unitarity, and Predicitivity of Inflation
+主讲：何敏熙（日本国立天文台）
+地点：理8栋118学术报告厅
+主办：量子物质研究院</description>
+    </item>
+    <item>
+      <title>学术讲座：温度耐受特征塑造昆虫群落多样性格局——以蚂蚁为例</title>
+      <link>http://life.scnu.edu.cn/a/20261211/6883.html</link>
+      <guid isPermaLink="false">http://life.scnu.edu.cn/a/20261211/6883.html</guid>
+      <pubDate>Fri, 11 Dec 2026 10:30:00 +0800</pubDate>
+      <category>生命科学学院</category>
+      <description>题目：温度耐受特征塑造昆虫群落多样性格局——以蚂蚁为例
+主讲：梁志文（北师香港浸会大学）
+地点：生命科学学院138会议室
+主办：生命科学学院</description>
     </item>
     <item>
       <title>尹航——From Symmetries to Asymmetries——Testing Fundamental Physics at LHCb</title>
@@ -96,10 +107,32 @@
 主办：量子物质研究院</description>
     </item>
     <item>
+      <title>学术讲座 | 论约翰·怀德曼作品的非裔残疾书写及新型残疾伦理观</title>
+      <link>http://sfs.scnu.edu.cn/a/20261211/3795.html</link>
+      <guid isPermaLink="false">http://sfs.scnu.edu.cn/a/20261211/3795.html</guid>
+      <pubDate>Fri, 11 Dec 2026 10:45:00 +0800</pubDate>
+      <category>外国语言文化学院</category>
+      <description>题目：学术讲座 | 论约翰·怀德曼作品的非裔残疾书写及新型残疾伦理观
+主讲：张琼（华南师范大学外国语言文化学院）
+地点：文科楼824
+主办：外国语言文化学院</description>
+    </item>
+    <item>
+      <title>物理学院学术报告（第68期）中国科学院物理研究所葛琛研究员｜基于氧化物物态调控的智能计算</title>
+      <link>https://physics.scnu.edu.cn/a/20261211/13460.html</link>
+      <guid isPermaLink="false">https://physics.scnu.edu.cn/a/20261211/13460.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:19:00 +0800</pubDate>
+      <category>物理学院</category>
+      <description>题目：基于氧化物物态调控的智能计算
+主讲：葛琛（中国科学院物理研究所）
+地点：理六栋302
+主办：物理学院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Thu, 10 Dec 2026 21:34:42 +0800</pubDate>
+      <pubDate>Fri, 11 Dec 2026 15:16:45 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）

@@ -8,26 +8,8 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261211/8937.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
-DTSTART:20261211T063000Z
-DTEND:20261211T073000Z
-SUMMARY:勷勤数学•专家报告-王宏玉｜On the D^+ operator on hig
- her-dimensional almost Kähler manifolds
-LOCATION:数科院东楼401
-DESCRIPTION:题目：On the D^+ operator on higher-dimensional almost Käh
- ler manifolds\n主讲：王宏玉（扬州大学）\n地点：数科院
- 东楼401\n主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261211/8937.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261211/8936.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261211T073000Z
 DTEND:20261211T083000Z
 SUMMARY:勷勤数学•专家报告-王侃｜On closed almost complex four
@@ -45,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261203/588.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261214T020000Z
 DTEND:20261214T030000Z
 SUMMARY:郑阳恒——Migdal效应直接观测和暗物质探测｜Migdal
@@ -63,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261214/8935.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261214T060000Z
 DTEND:20261214T070000Z
 SUMMARY:勷勤数学•专家报告-朱苗苗｜Analysis of solution space
@@ -81,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261214/11292.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261214T063000Z
 DTEND:20261214T073000Z
 SUMMARY:华师经管实务讲座第107期（会计）｜如何求职突破
@@ -99,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261210/593.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:顾嘉荫——Scattering entanglement entropy between one particl
@@ -117,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261215/8934.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261215T070000Z
 DTEND:20261215T080000Z
 SUMMARY:勷勤数学•专家报告-李善鹏｜纵向生物标志物的
@@ -135,8 +117,44 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://iqm.scnu.edu.cn/a/20261211/595.html@danchekey.github.io
+DTSTAMP:20261211T081531Z
+DTSTART:20261216T020000Z
+DTEND:20261216T030000Z
+SUMMARY:何敏熙——Geometry\, Unitarity\, and Predicitivity of Inflati
+ on
+LOCATION:理8栋118学术报告厅
+DESCRIPTION:题目：Geometry\, Unitarity\, and Predicitivity of Inflation
+ \n主讲：何敏熙（日本国立天文台）\n地点：理8栋118学
+ 术报告厅\n主办：量子物质研究院
+URL:http://iqm.scnu.edu.cn/a/20261211/595.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:http://life.scnu.edu.cn/a/20261211/6883.html@danchekey.github.io
+DTSTAMP:20261211T081531Z
+DTSTART:20261216T070000Z
+DTEND:20261216T080000Z
+SUMMARY:学术讲座：温度耐受特征塑造昆虫群落多样性格局
+ ——以蚂蚁为例
+LOCATION:生命科学学院138会议室
+DESCRIPTION:题目：温度耐受特征塑造昆虫群落多样性格局
+ ——以蚂蚁为例\n主讲：梁志文（北师香港浸会大学）\n
+ 地点：生命科学学院138会议室\n主办：生命科学学院
+URL:http://life.scnu.edu.cn/a/20261211/6883.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261210/594.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261217T060000Z
 DTEND:20261217T070000Z
 SUMMARY:尹航——From Symmetries to Asymmetries——Testing Fundamenta
@@ -153,8 +171,45 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://sfs.scnu.edu.cn/a/20261211/3795.html@danchekey.github.io
+DTSTAMP:20261211T081531Z
+DTSTART:20261217T070000Z
+DTEND:20261217T080000Z
+SUMMARY:学术讲座 | 论约翰·怀德曼作品的非裔残疾书写及
+ 新型残疾伦理观
+LOCATION:文科楼824
+DESCRIPTION:题目：学术讲座 | 论约翰·怀德曼作品的非裔残
+ 疾书写及新型残疾伦理观\n主讲：张琼（华南师范大学
+ 外国语言文化学院）\n地点：文科楼824\n主办：外国语言
+ 文化学院
+URL:http://sfs.scnu.edu.cn/a/20261211/3795.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:https://physics.scnu.edu.cn/a/20261211/13460.html@danchekey.github.io
+DTSTAMP:20261211T081531Z
+DTSTART:20261217T070000Z
+DTEND:20261217T080000Z
+SUMMARY:物理学院学术报告（第68期）中国科学院物理研究
+ 所葛琛研究员｜基于氧化物物态调控的智能计算
+LOCATION:理六栋302
+DESCRIPTION:题目：基于氧化物物态调控的智能计算\n主讲：
+ 葛琛（中国科学院物理研究所）\n地点：理六栋302\n主办
+ ：物理学院
+URL:https://physics.scnu.edu.cn/a/20261211/13460.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8898.html@danchekey.github.io
-DTSTAMP:20261210T143328Z
+DTSTAMP:20261211T081531Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:勷勤数学•专家报告-杨绮云｜Dimensional reduction for 
