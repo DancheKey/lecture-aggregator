@@ -148,6 +148,8 @@ jobs:
         run: python tests/test_reparse_incomplete_20261120.py
       - name: Run VLM split-title / merged-bio tests (2026-11-20)
         run: python tests/test_vlm_split_title_bio_20261120.py
+      - name: Run Pages smoke check tests (2026-12-14)
+        run: python tests/test_pages_smoke_20261214.py
       - name: Run mother-record guard tests
         run: python tests/test_mother_record_guard.py
       - name: Run stage function variable leak check

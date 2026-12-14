@@ -74,13 +74,15 @@ GROUPS = [
     {'name': 'frontend', 'pats': ['site/', 'scripts/generate_frontend_data.py',
                                   'scripts/frontend_fields.py', 'scripts/tailwind-input.css',
                                   'scripts/tailwind.config.js',
+                                  'scripts/check_pages_assets.py',
                                   # 2026-10-27：繁简映射表生成器，产物是 site/app.core.js
                                   # 的两个常量，改它必须连前端 schema/一致性一起验。
                                   'scripts/gen_search_t2s.py'],
      'tests': ['tests/test_frontend_schema.py', 'tests/test_frontend_consistency.py',
                'tests/test_venue_fold.py',
                'tests/test_module_compile.py', 'tests/test_env_flags.py',
-               'tests/test_site_assets.py', 'tests/test_event_pages.py']},
+               'tests/test_site_assets.py', 'tests/test_event_pages.py',
+               'tests/test_pages_smoke_20261214.py']},
     # server.py（含它镜像的前端派生逻辑；socket 超时用例使其偏重）
     {'name': 'server', 'pats': ['server.py'],
      'tests': ['tests/test_server.py', 'tests/test_frontend_consistency.py',

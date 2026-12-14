@@ -627,7 +627,7 @@ jobs:
       contents: read     # 仅检出已推送的产物
       pages: write       # 上传 Pages 产物
       id-token: write    # deploy-pages 的 OIDC 换取部署令牌
-      actions: read      # 确认 github-pages 构件已在接口可见（2026-11-25）
+      actions: write     # 确认 github-pages 构件 + 资源失败时触发一次 deploy.yml
     steps:
       - name: 校验发布 SHA
         env:
@@ -676,6 +676,30 @@ jobs:
       - name: 部署到 GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: 检查线上关键资源
+        id: smoke
+        continue-on-error: true
+        run: |
+          python scripts/check_pages_assets.py \
+            --base-url "${{ steps.deployment.outputs.page_url }}" \
+            --attempts 6 --interval 10
+
+      # 与 deploy.yml 同款一次性重试：daily 的重试 run 不再触发第二次。
+      - name: 自动触发一次重新部署
+        if: steps.smoke.outcome == 'failure' && github.event.inputs.smoke_retry != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "::error::线上关键资源检查失败，自动触发一次重新部署（smoke_retry=true）"
+          gh workflow run deploy.yml --ref main -f smoke_retry=true
+
+      - name: 资源检查失败
+        if: steps.smoke.outcome == 'failure'
+        run: |
+          echo "::error::线上关键资源检查失败，详见上方 PAGES-SMOKE 日志"
+          exit 1
 
   # ---------------------------------------------------------------------
   # gate：失败源告警。只读 data/last_scrape.json，不做任何写操作。

@@ -4,7 +4,13 @@ name: 部署到 GitHub Pages
 on:
   push:
     branches: [main]
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      smoke_retry:
+        description: '资源检查失败后的自动重试（最多一次）'
+        required: false
+        default: false
+        type: boolean
 
 # 发布 Pages 所需的最小权限
 permissions:
@@ -89,6 +95,7 @@ jobs:
             tests/test_competition_title_guard_20261120.py
             tests/test_reparse_incomplete_20261120.py
             tests/test_vlm_split_title_bio_20261120.py
+            tests/test_pages_smoke_20261214.py
             tests/test_mother_record_guard.py
             tests/test_stage_var_leak.py
             tests/test_ledger.py
@@ -275,3 +282,28 @@ jobs:
       - name: 部署到 GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: 检查线上关键资源
+        id: smoke
+        continue-on-error: true
+        run: |
+          python scripts/check_pages_assets.py \
+            --base-url "${{ steps.deployment.outputs.page_url }}" \
+            --attempts 6 --interval 10
+
+      # 只触发一次：smoke_retry=true 的重试 run 再失败时，本步跳过，
+      # 由最后一步标红，避免「失败→重部署→失败」无限循环。
+      - name: 自动触发一次重新部署
+        if: steps.smoke.outcome == 'failure' && github.event.inputs.smoke_retry != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "::error::线上关键资源检查失败，自动触发一次重新部署（smoke_retry=true）"
+          gh workflow run deploy.yml --ref main -f smoke_retry=true
+
+      - name: 资源检查失败
+        if: steps.smoke.outcome == 'failure'
+        run: |
+          echo "::error::线上关键资源检查失败，详见上方 PAGES-SMOKE 日志"
+          exit 1
