@@ -5,30 +5,8 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:15:31 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:14:14 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>勷勤数学•专家报告-朱苗苗｜Analysis of solution spaces for some geometric PDEs</title>
-      <link>http://maths.scnu.edu.cn/a/20261214/8935.html</link>
-      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261214/8935.html</guid>
-      <pubDate>Fri, 11 Dec 2026 15:21:43 +0800</pubDate>
-      <category>数学科学学院</category>
-      <description>题目：Analysis of solution spaces for some geometric PDEs
-主讲：朱苗苗（上海交通大学）
-地点：数科院东楼401
-主办：数学科学学院</description>
-    </item>
-    <item>
-      <title>华师经管实务讲座第107期（会计）｜如何求职突破——招聘面试技巧分享</title>
-      <link>https://em.scnu.edu.cn/a/20261214/11292.html</link>
-      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261214/11292.html</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:51 +0800</pubDate>
-      <category>经济与管理学院</category>
-      <description>题目：如何求职突破——招聘面试技巧分享
-主讲：赵昆（广州云擎信息咨询有限公司）
-地点：文二栋536国际学术报告厅
-主办：经济与管理学院</description>
-    </item>
     <item>
       <title>顾嘉荫——Scattering entanglement entropy between one particle species and the others</title>
       <link>http://iqm.scnu.edu.cn/a/20261210/593.html</link>
@@ -44,7 +22,7 @@
       <title>勷勤数学•专家报告-李善鹏｜纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模</title>
       <link>http://maths.scnu.edu.cn/a/20261215/8934.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261215/8934.html</guid>
-      <pubDate>Fri, 11 Dec 2026 15:51:54 +0800</pubDate>
+      <pubDate>Mon, 14 Dec 2026 21:50:37 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：纵向生物标志物的个体平均水平、个体内变异与竞争风险结局的联合建模
 主讲：李善鹏（北师香港浸会大学）
@@ -110,12 +88,45 @@
       <title>勷勤数学•专家报告-杨绮云｜Dimensional reduction for anyons in the average-field approximation</title>
       <link>http://maths.scnu.edu.cn/a/20261218/8898.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261218/8898.html</guid>
-      <pubDate>Fri, 11 Dec 2026 15:16:45 +0800</pubDate>
+      <pubDate>Mon, 14 Dec 2026 21:15:28 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Dimensional reduction for anyons in the average-field approximation
 主讲：杨绮云（Basque Center for Applied Mathematics (BCAM)）
 地点：数科院东楼401
 主办：数学科学学院</description>
+    </item>
+    <item>
+      <title>学术讲座：基于iPSC的心脏疾病模型构建与药物筛选</title>
+      <link>http://life.scnu.edu.cn/a/20261214/6885.html</link>
+      <guid isPermaLink="false">http://life.scnu.edu.cn/a/20261214/6885.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:28:00 +0800</pubDate>
+      <category>生命科学学院</category>
+      <description>题目：基于iPSC的心脏疾病模型构建与药物筛选
+主讲：张铁军（广州医科大学）
+地点：生命科学学院102会议室
+主办：生命科学学院</description>
+    </item>
+    <item>
+      <title>学术讲座：肠道病毒EV-D68的呼吸道传播机制</title>
+      <link>http://life.scnu.edu.cn/a/20261214/6889.html</link>
+      <guid isPermaLink="false">http://life.scnu.edu.cn/a/20261214/6889.html</guid>
+      <pubDate>Mon, 14 Dec 2026 17:26:00 +0800</pubDate>
+      <category>生命科学学院</category>
+      <description>题目：肠道病毒EV-D68的呼吸道传播机制
+主讲：魏伟（吉林大学）
+地点：生命科学学院102会议室
+主办：生命科学学院</description>
+    </item>
+    <item>
+      <title>学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制</title>
+      <link>http://life.scnu.edu.cn/a/20261214/6888.html</link>
+      <guid isPermaLink="false">http://life.scnu.edu.cn/a/20261214/6888.html</guid>
+      <pubDate>Mon, 14 Dec 2026 17:16:00 +0800</pubDate>
+      <category>生命科学学院</category>
+      <description>题目：铜绿假单胞菌慢性呼吸道感染致病机制
+主讲：周西坤（四川大学）
+地点：生命科学学院102会议室
+主办：生命科学学院</description>
     </item>
   </channel>
 </rss>

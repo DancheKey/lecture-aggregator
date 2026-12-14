@@ -8,44 +8,8 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261214/8935.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
-DTSTART:20261214T060000Z
-DTEND:20261214T070000Z
-SUMMARY:勷勤数学•专家报告-朱苗苗｜Analysis of solution space
- s for some geometric PDEs
-LOCATION:数科院东楼401
-DESCRIPTION:题目：Analysis of solution spaces for some geometric PDEs\n
- 主讲：朱苗苗（上海交通大学）\n地点：数科院东楼401\n
- 主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261214/8935.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:https://em.scnu.edu.cn/a/20261214/11292.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
-DTSTART:20261214T063000Z
-DTEND:20261214T073000Z
-SUMMARY:华师经管实务讲座第107期（会计）｜如何求职突破
- ——招聘面试技巧分享
-LOCATION:文二栋536国际学术报告厅
-DESCRIPTION:题目：如何求职突破——招聘面试技巧分享\n主
- 讲：赵昆（广州云擎信息咨询有限公司）\n地点：文二
- 栋536国际学术报告厅\n主办：经济与管理学院
-URL:https://em.scnu.edu.cn/a/20261214/11292.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261210/593.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:顾嘉荫——Scattering entanglement entropy between one particl
@@ -63,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261215/8934.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261215T070000Z
 DTEND:20261215T080000Z
 SUMMARY:勷勤数学•专家报告-李善鹏｜纵向生物标志物的
@@ -82,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261211/595.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:何敏熙——Geometry\, Unitarity\, and Predicitivity of Inflati
@@ -100,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261211/6883.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261216T070000Z
 DTEND:20261216T080000Z
 SUMMARY:学术讲座：温度耐受特征塑造昆虫群落多样性格局
@@ -118,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261210/594.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261217T060000Z
 DTEND:20261217T070000Z
 SUMMARY:尹航——From Symmetries to Asymmetries——Testing Fundamenta
@@ -136,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://sfs.scnu.edu.cn/a/20261211/3795.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261217T070000Z
 DTEND:20261217T080000Z
 SUMMARY:学术讲座 | 论约翰·怀德曼作品的非裔残疾书写及
@@ -155,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261211/13460.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261217T070000Z
 DTEND:20261217T080000Z
 SUMMARY:物理学院学术报告（第68期）中国科学院物理研究
@@ -173,7 +137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8898.html@danchekey.github.io
-DTSTAMP:20261211T081531Z
+DTSTAMP:20261214T141414Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:勷勤数学•专家报告-杨绮云｜Dimensional reduction for 
@@ -183,6 +147,57 @@ DESCRIPTION:题目：Dimensional reduction for anyons in the average-field
   approximation\n主讲：杨绮云（Basque Center for Applied Mathematic
  s (BCAM)）\n地点：数科院东楼401\n主办：数学科学学院
 URL:http://maths.scnu.edu.cn/a/20261218/8898.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:http://life.scnu.edu.cn/a/20261214/6885.html@danchekey.github.io
+DTSTAMP:20261214T141414Z
+DTSTART:20261218T060000Z
+DTEND:20261218T070000Z
+SUMMARY:学术讲座：基于iPSC的心脏疾病模型构建与药物筛选
+LOCATION:生命科学学院102会议室
+DESCRIPTION:题目：基于iPSC的心脏疾病模型构建与药物筛选\
+ n主讲：张铁军（广州医科大学）\n地点：生命科学学院1
+ 02会议室\n主办：生命科学学院
+URL:http://life.scnu.edu.cn/a/20261214/6885.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:http://life.scnu.edu.cn/a/20261214/6889.html@danchekey.github.io
+DTSTAMP:20261214T141414Z
+DTSTART:20261225T063000Z
+DTEND:20261225T073000Z
+SUMMARY:学术讲座：肠道病毒EV-D68的呼吸道传播机制
+LOCATION:生命科学学院102会议室
+DESCRIPTION:题目：肠道病毒EV-D68的呼吸道传播机制\n主讲：
+ 魏伟（吉林大学）\n地点：生命科学学院102会议室\n主办
+ ：生命科学学院
+URL:http://life.scnu.edu.cn/a/20261214/6889.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:http://life.scnu.edu.cn/a/20261214/6888.html@danchekey.github.io
+DTSTAMP:20261214T141414Z
+DTSTART:20261225T080000Z
+DTEND:20261225T090000Z
+SUMMARY:学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制
+LOCATION:生命科学学院102会议室
+DESCRIPTION:题目：铜绿假单胞菌慢性呼吸道感染致病机制\n
+ 主讲：周西坤（四川大学）\n地点：生命科学学院102会
+ 议室\n主办：生命科学学院
+URL:http://life.scnu.edu.cn/a/20261214/6888.html
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
