@@ -8,42 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://life.scnu.edu.cn/a/20261211/6883.html@danchekey.github.io
-DTSTAMP:20261216T074522Z
-DTSTART:20261216T070000Z
-DTEND:20261216T080000Z
-SUMMARY:学术讲座：温度耐受特征塑造昆虫群落多样性格局
- ——以蚂蚁为例
-LOCATION:生命科学学院138会议室
-DESCRIPTION:题目：温度耐受特征塑造昆虫群落多样性格局
- ——以蚂蚁为例\n主讲：梁志文（北师香港浸会大学）\n
- 地点：生命科学学院138会议室\n主办：生命科学学院
-URL:http://life.scnu.edu.cn/a/20261211/6883.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261216/8941.html@danchekey.github.io
-DTSTAMP:20261216T074522Z
-DTSTART:20261216T080000Z
-DTEND:20261216T090000Z
-SUMMARY:勷勤数学•专家报告-冯雨｜Nonsymmetric traveling wave s
- olutions in a Hele-Shaw type tumor growth model
-LOCATION:数科院东楼401
-DESCRIPTION:题目：Nonsymmetric traveling wave solutions in a Hele-Shaw 
- type tumor growth model\n主讲：冯雨（大湾区大学）\n地点：
- 数科院东楼401\n主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261216/8941.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261217/11300.html@danchekey.github.io
 DTSTAMP:20261216T074522Z
 DTSTART:20261217T043000Z
