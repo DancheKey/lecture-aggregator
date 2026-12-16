@@ -8,26 +8,8 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://iqm.scnu.edu.cn/a/20261211/595.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
-DTSTART:20261216T020000Z
-DTEND:20261216T030000Z
-SUMMARY:何敏熙——Geometry\, Unitarity\, and Predicitivity of Inflati
- on
-LOCATION:理8栋118学术报告厅
-DESCRIPTION:题目：Geometry\, Unitarity\, and Predicitivity of Inflation
- \n主讲：何敏熙（日本国立天文台）\n地点：理8栋118学
- 术报告厅\n主办：量子物质研究院
-URL:http://iqm.scnu.edu.cn/a/20261211/595.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261211/6883.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261216T070000Z
 DTEND:20261216T080000Z
 SUMMARY:学术讲座：温度耐受特征塑造昆虫群落多样性格局
@@ -45,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261216/8941.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261216T080000Z
 DTEND:20261216T090000Z
 SUMMARY:勷勤数学•专家报告-冯雨｜Nonsymmetric traveling wave s
@@ -62,8 +44,27 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:https://em.scnu.edu.cn/a/20261217/11300.html@danchekey.github.io
+DTSTAMP:20261216T074522Z
+DTSTART:20261217T043000Z
+DTEND:20261217T053000Z
+SUMMARY:华师经英seminar第72期｜The Impact of Interest Rate Liberali
+ zation on Labor Investment Efficiency: Evidence from China
+LOCATION:大学城校园文2栋301会议室
+DESCRIPTION:题目：The Impact of Interest Rate Liberalization on Labor I
+ nvestment Efficiency: Evidence from China\n主讲：丁辉（华南师范
+ 大学经济与管理学院）\n地点：大学城校园文2栋301会议
+ 室\n主办：经济与管理学院
+URL:https://em.scnu.edu.cn/a/20261217/11300.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261210/594.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261217T060000Z
 DTEND:20261217T070000Z
 SUMMARY:尹航——From Symmetries to Asymmetries——Testing Fundamenta
@@ -81,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://sfs.scnu.edu.cn/a/20261211/3795.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261217T070000Z
 DTEND:20261217T080000Z
 SUMMARY:学术讲座 | 论约翰·怀德曼作品的非裔残疾书写及
@@ -100,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261211/13460.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261217T070000Z
 DTEND:20261217T080000Z
 SUMMARY:物理学院学术报告（第68期）中国科学院物理研究
@@ -117,8 +118,28 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:https://em.scnu.edu.cn/a/20261217/11299.html@danchekey.github.io
+DTSTAMP:20261216T074522Z
+DTSTART:20261217T070000Z
+DTEND:20261217T080000Z
+SUMMARY:华师经管学术讲座第560期（经济）｜The Public Health 
+ Returns to Human Capital and Their Persistence: Evidence from the Withdra
+ wal of Sent-Down Youths in China
+LOCATION:大学城校园文二栋301会议室
+DESCRIPTION:题目：The Public Health Returns to Human Capital and Their 
+ Persistence: Evidence from the Withdrawal of Sent-Down Youths in China\n
+ 主讲：梁平汉（中山大学）\n地点：大学城校园文二栋30
+ 1会议室\n主办：经济与管理学院
+URL:https://em.scnu.edu.cn/a/20261217/11299.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8898.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:勷勤数学•专家报告-杨绮云｜Dimensional reduction for 
@@ -136,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6885.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261218T060000Z
 DTEND:20261218T070000Z
 SUMMARY:学术讲座：基于iPSC的心脏疾病模型构建与药物筛选
@@ -153,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8946.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261218T070000Z
 DTEND:20261218T080000Z
 SUMMARY:勷勤数学•专家报告-金贤安｜On polymatroid Tutte polyn
@@ -171,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261218/8947.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261218T083000Z
 DTEND:20261218T093000Z
 SUMMARY:勷勤数学•专家报告-杨卫华｜Several results on graphs 
@@ -189,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261221/8940.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261221T110000Z
 DTEND:20261221T120000Z
 SUMMARY:勷勤数学•专家报告-韩永生｜多参数奇异积分算子
@@ -205,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261224/8943.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261224T070000Z
 DTEND:20261224T080000Z
 SUMMARY:勷勤数学•专家报告-王静瑜｜Multi-View Representation 
@@ -223,7 +244,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261225/8942.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261225T020000Z
 DTEND:20261225T030000Z
 SUMMARY:勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representatio
@@ -241,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6889.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261225T063000Z
 DTEND:20261225T073000Z
 SUMMARY:学术讲座：肠道病毒EV-D68的呼吸道传播机制
@@ -258,7 +279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6888.html@danchekey.github.io
-DTSTAMP:20261215T124349Z
+DTSTAMP:20261216T074522Z
 DTSTART:20261225T080000Z
 DTEND:20261225T090000Z
 SUMMARY:学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制
