@@ -8,25 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:https://em.scnu.edu.cn/a/20261217/11300.html@danchekey.github.io
-DTSTAMP:20261216T074522Z
-DTSTART:20261217T043000Z
-DTEND:20261217T053000Z
-SUMMARY:华师经英seminar第72期｜The Impact of Interest Rate Liberali
- zation on Labor Investment Efficiency: Evidence from China
-LOCATION:大学城校园文2栋301会议室
-DESCRIPTION:题目：The Impact of Interest Rate Liberalization on Labor I
- nvestment Efficiency: Evidence from China\n主讲：丁辉（华南师范
- 大学经济与管理学院）\n地点：大学城校园文2栋301会议
- 室\n主办：经济与管理学院
-URL:https://em.scnu.edu.cn/a/20261217/11300.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261210/594.html@danchekey.github.io
 DTSTAMP:20261216T074522Z
 DTSTART:20261217T060000Z
