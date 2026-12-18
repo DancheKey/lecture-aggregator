@@ -8,59 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://life.scnu.edu.cn/a/20261214/6885.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
-DTSTART:20261218T060000Z
-DTEND:20261218T070000Z
-SUMMARY:学术讲座：基于iPSC的心脏疾病模型构建与药物筛选
-LOCATION:生命科学学院102会议室
-DESCRIPTION:题目：基于iPSC的心脏疾病模型构建与药物筛选\
- n主讲：张铁军（广州医科大学）\n地点：生命科学学院1
- 02会议室\n主办：生命科学学院
-URL:http://life.scnu.edu.cn/a/20261214/6885.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261218/8946.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
-DTSTART:20261218T070000Z
-DTEND:20261218T080000Z
-SUMMARY:勷勤数学•专家报告-金贤安｜On polymatroid Tutte polyn
- omial
-LOCATION:数科院东楼401
-DESCRIPTION:题目：On polymatroid Tutte polynomial\n主讲：金贤安
- （厦门大学）\n地点：数科院东楼401\n主办：数学科学学
- 院
-URL:http://maths.scnu.edu.cn/a/20261218/8946.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261218/8947.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
-DTSTART:20261218T083000Z
-DTEND:20261218T093000Z
-SUMMARY:勷勤数学•专家报告-杨卫华｜Several results on graphs 
- excluding 2-connected or 3-connected minors
-LOCATION:数科院东楼401
-DESCRIPTION:题目：Several results on graphs excluding 2-connected or 3-
- connected minors\n主讲：杨卫华（太原理工大学）\n地点：
- 数科院东楼401\n主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261218/8947.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261220/8949.html@danchekey.github.io
 DTSTAMP:20261218T053820Z
 DTSTART:20261220T073000Z
