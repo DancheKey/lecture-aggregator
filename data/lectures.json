@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:38:20+08:00",
+  "updatedAt": "2026-12-19T04:33:25+08:00",
   "data": [
     {
       "sourceUrl": "http://life.scnu.edu.cn/a/20261214/6888.html",
@@ -128,6 +128,35 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "勷勤数学•专家报告-王静瑜"
+    },
+    {
+      "sourceUrl": "http://maths.scnu.edu.cn/a/20261222/8950.html",
+      "images": [],
+      "college": "数学科学学院",
+      "campus": "石牌",
+      "title": "勷勤数学•专家报告-杜魁",
+      "topic": "TriCG with deflated restarting for symmetric quasi-definite linear systems",
+      "lectureStart": "2026-12-22 14:20:00",
+      "lectureEnd": "2026-12-22 15:20:00",
+      "location": "数科院东楼401",
+      "speaker": "杜魁",
+      "speakerTitle": "教授",
+      "speakerAffiliation": "厦门大学",
+      "inviter": "黎稳",
+      "speakerBio": "杜魁,厦门大学数学科学学院教授、博导,2009年8月博士毕业于香港城市大学,2009年9月至2011年4月在芬兰阿尔托大学做博士后,2011年6月至今在厦门大学数学科学学院工作;主持国家自然科学基金面上项目三项,参与重大研究计划重点支持项目一项;目前主要研究兴趣为大规模线性方程组Krylov子空间方法、随机迭代法,线性反问题的计算方法等。",
+      "organizer": "数学科学学院",
+      "publishTime": "2026-12-22 09:38:00",
+      "publishTimeSource": "label",
+      "timeConfidence": "high",
+      "timeNote": "same-day-normal",
+      "abstract": "TriCG is a short-recurrence iterative method recently introduced by Montoison and Orban [SIAM J. Sci. Comput., 43 (2021), pp. A2502-A2525] for solving symmetric quasi-definite (SQD) linear systems. TriCG takes advantage of the inherent block structure of SQD linear systems and performs substantially better than SYMMLQ. However, numerical experiments have revealed that the convergence of TriCG is typically slow when the off-diagonal block contains a substantial number of large elliptic singular values. To address this limitation, we introduce a deflation strategy tailored for TriCG to improve its convergence behavior. Specifically, we develop a generalized Saunders-Simon-Yip process with deflated restarting to construct the deflation subspaces. Building upon this process, we propose a novel method termed TriCG with deflated restarting. The deflation subspaces can also be utilized to solve SQD linear systems with multiple right-hand sides. Numerical experiments are provided to illustrate the superior performance of the proposed methods.",
+      "llmTextEnhanced": true,
+      "llmVerdict": "consistent",
+      "llmSpeakerSource": null,
+      "llmAdopted": "speakerTitle",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "勷勤数学•专家报告-杜魁"
     },
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261221/8940.html",

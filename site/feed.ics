@@ -9,7 +9,7 @@ X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261220/8949.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
+DTSTAMP:20261218T203325Z
 DTSTART:20261220T073000Z
 DTEND:20261220T083000Z
 SUMMARY:勷勤数学•专家报告-郝荣霞｜Perfect matching cover ind
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261221/8940.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
+DTSTAMP:20261218T203325Z
 DTSTART:20261221T110000Z
 DTEND:20261221T120000Z
 SUMMARY:勷勤数学•专家报告-韩永生｜多参数奇异积分算子
@@ -42,8 +42,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261222/8950.html@danchekey.github.io
+DTSTAMP:20261218T203325Z
+DTSTART:20261222T062000Z
+DTEND:20261222T072000Z
+SUMMARY:勷勤数学•专家报告-杜魁｜TriCG with deflated restartin
+ g for symmetric quasi-definite linear systems
+LOCATION:数科院东楼401
+DESCRIPTION:题目：TriCG with deflated restarting for symmetric quasi-de
+ finite linear systems\n主讲：杜魁（厦门大学）\n地点：数科
+ 院东楼401\n主办：数学科学学院
+URL:http://maths.scnu.edu.cn/a/20261222/8950.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261224/8943.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
+DTSTAMP:20261218T203325Z
 DTSTART:20261224T070000Z
 DTEND:20261224T080000Z
 SUMMARY:勷勤数学•专家报告-王静瑜｜Multi-View Representation 
@@ -61,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261225/8942.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
+DTSTAMP:20261218T203325Z
 DTSTART:20261225T020000Z
 DTEND:20261225T030000Z
 SUMMARY:勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representatio
@@ -79,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6889.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
+DTSTAMP:20261218T203325Z
 DTSTART:20261225T063000Z
 DTEND:20261225T073000Z
 SUMMARY:学术讲座：肠道病毒EV-D68的呼吸道传播机制
@@ -96,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6888.html@danchekey.github.io
-DTSTAMP:20261218T053820Z
+DTSTAMP:20261218T203325Z
 DTSTART:20261225T080000Z
 DTEND:20261225T090000Z
 SUMMARY:学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制

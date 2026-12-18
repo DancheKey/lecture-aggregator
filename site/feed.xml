@@ -5,13 +5,13 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:38:20 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:33:25 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>勷勤数学•专家报告-郝荣霞｜Perfect matching cover indices of some snarks</title>
       <link>http://maths.scnu.edu.cn/a/20261220/8949.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261220/8949.html</guid>
-      <pubDate>Fri, 18 Dec 2026 13:19:18 +0800</pubDate>
+      <pubDate>Sat, 19 Dec 2026 04:14:23 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Perfect matching cover indices of some snarks
 主讲：郝荣霞（北京交通大学）
@@ -22,7 +22,7 @@
       <title>勷勤数学•专家报告-韩永生｜多参数奇异积分算子</title>
       <link>http://maths.scnu.edu.cn/a/20261221/8940.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261221/8940.html</guid>
-      <pubDate>Fri, 18 Dec 2026 13:08:42 +0800</pubDate>
+      <pubDate>Sat, 19 Dec 2026 04:03:47 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：多参数奇异积分算子
 主讲：韩永生（奥本大学）
@@ -30,10 +30,21 @@
 主办：数学科学学院</description>
     </item>
     <item>
+      <title>勷勤数学•专家报告-杜魁｜TriCG with deflated restarting for symmetric quasi-definite linear systems</title>
+      <link>http://maths.scnu.edu.cn/a/20261222/8950.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261222/8950.html</guid>
+      <pubDate>Sat, 19 Dec 2026 04:27:15 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：TriCG with deflated restarting for symmetric quasi-definite linear systems
+主讲：杜魁（厦门大学）
+地点：数科院东楼401
+主办：数学科学学院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-王静瑜｜Multi-View Representation via Coupling Local Consistency and High-Order Graph Embedding</title>
       <link>http://maths.scnu.edu.cn/a/20261224/8943.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261224/8943.html</guid>
-      <pubDate>Fri, 18 Dec 2026 12:40:36 +0800</pubDate>
+      <pubDate>Sat, 19 Dec 2026 03:35:41 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Multi-View Representation via Coupling Local Consistency and High-Order Graph Embedding
 主讲：王静瑜（哈尔滨工程大学）
@@ -44,7 +55,7 @@
       <title>勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representation for High-Dimension Data Processing</title>
       <link>http://maths.scnu.edu.cn/a/20261225/8942.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8942.html</guid>
-      <pubDate>Fri, 18 Dec 2026 13:06:00 +0800</pubDate>
+      <pubDate>Sat, 19 Dec 2026 04:01:05 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Low-Rank Tensor Representation for High-Dimension Data Processing
 主讲：丁猛（西南交通大学数学学院）
