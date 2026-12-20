@@ -2,15 +2,6 @@
   "history": [
     {
       "date": "2026-12-01",
-      "checkedAt": "2026-12-01T00:57:35+08:00",
-      "totalUrls": 61,
-      "failCount": 0,
-      "suspectCount": 0,
-      "unconfiguredCount": 1,
-      "failedKeys": []
-    },
-    {
-      "date": "2026-12-01",
       "checkedAt": "2026-12-01T14:56:25+08:00",
       "totalUrls": 61,
       "failCount": 0,
@@ -541,9 +532,21 @@
       "suspectCount": 0,
       "unconfiguredCount": 1,
       "failedKeys": []
+    },
+    {
+      "date": "2026-12-21",
+      "checkedAt": "2026-12-21T04:09:32+08:00",
+      "totalUrls": 61,
+      "failCount": 2,
+      "suspectCount": 0,
+      "unconfiguredCount": 1,
+      "failedKeys": [
+        "http://cs.scnu.edu.cn/xueyuanxinwen/",
+        "http://soe.scnu.edu.cn/tongzhigonggao/"
+      ]
     }
   ],
-  "lastCheckedAt": "2026-12-20T18:52:57+08:00",
+  "lastCheckedAt": "2026-12-21T04:09:32+08:00",
   "lastResults": [
     {
       "source": "教育科学学院",
@@ -626,8 +629,8 @@
       "source": "计算机学院",
       "campus": "石牌",
       "url": "http://cs.scnu.edu.cn/xueyuanxinwen/",
-      "status": "ok",
-      "detail": "HTTP 200"
+      "status": "error",
+      "detail": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "计算机学院",
@@ -780,8 +783,8 @@
       "source": "环境学院",
       "campus": "大学城",
       "url": "http://soe.scnu.edu.cn/tongzhigonggao/",
-      "status": "ok",
-      "detail": "HTTP 200"
+      "status": "error",
+      "detail": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "环境学院",
