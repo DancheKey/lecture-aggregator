@@ -1,10 +1,4 @@
 {
-  "mode": "incremental",
-  "attempted_at": "2026-12-21T04:08:27+08:00",
-  "failed_sources": [
-    "科学研究院: 列表页取回失败 1/1（首个：https://kxyjy.scnu.edu.cn/tongzhigonggao/）",
-    "国际交流合作处: 推导翻页页取回失败 1 页（首个：http://io.scnu.edu.cn/Notice/2.html）",
-    "图书馆: 推导翻页页取回失败 1 页（首个：https://lib.scnu.edu.cn/news/zuixingonggao/6.html）"
-  ],
-  "last_scrape": "2026-12-20T18:44:43+08:00"
+  "last_scrape": "2026-12-21T09:07:17+08:00",
+  "mode": "incremental"
 }
