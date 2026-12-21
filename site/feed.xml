@@ -5,24 +5,13 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:33:25 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:00:32 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>勷勤数学•专家报告-韩永生｜多参数奇异积分算子</title>
-      <link>http://maths.scnu.edu.cn/a/20261221/8940.html</link>
-      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261221/8940.html</guid>
-      <pubDate>Sat, 19 Dec 2026 04:03:47 +0800</pubDate>
-      <category>数学科学学院</category>
-      <description>题目：多参数奇异积分算子
-主讲：韩永生（奥本大学）
-地点：数科院东楼507
-主办：数学科学学院</description>
-    </item>
     <item>
       <title>勷勤数学•专家报告-杜魁｜TriCG with deflated restarting for symmetric quasi-definite linear systems</title>
       <link>http://maths.scnu.edu.cn/a/20261222/8950.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261222/8950.html</guid>
-      <pubDate>Sat, 19 Dec 2026 04:27:15 +0800</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:54:22 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：TriCG with deflated restarting for symmetric quasi-definite linear systems
 主讲：杜魁（厦门大学）
@@ -30,10 +19,32 @@
 主办：数学科学学院</description>
     </item>
     <item>
+      <title>华师经英seminar第73期｜灵活用工的驱动因素与财务杠杆效应——机器学习与回归分析的证据</title>
+      <link>https://em.scnu.edu.cn/a/20261224/11306.html</link>
+      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261224/11306.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:10:53 +0800</pubDate>
+      <category>经济与管理学院</category>
+      <description>题目：灵活用工的驱动因素与财务杠杆效应——机器学习与回归分析的证据
+主讲：涂漫漫（华南师范大学经济与管理学院）
+地点：文2栋301会议室
+主办：经济与管理学院</description>
+    </item>
+    <item>
+      <title>华师经管学术讲座第561期（经济）｜运动与国家</title>
+      <link>https://em.scnu.edu.cn/a/20261224/11307.html</link>
+      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261224/11307.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:27:31 +0800</pubDate>
+      <category>经济与管理学院</category>
+      <description>题目：运动与国家
+主讲：张琼（中国人民大学公共管理学院）
+地点：文2栋301会议室
+主办：经济与管理学院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-王静瑜｜Multi-View Representation via Coupling Local Consistency and High-Order Graph Embedding</title>
       <link>http://maths.scnu.edu.cn/a/20261224/8943.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261224/8943.html</guid>
-      <pubDate>Sat, 19 Dec 2026 03:35:41 +0800</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:02:48 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Multi-View Representation via Coupling Local Consistency and High-Order Graph Embedding
 主讲：王静瑜（哈尔滨工程大学）
@@ -41,10 +52,21 @@
 主办：数学科学学院</description>
     </item>
     <item>
+      <title>华师经管学术讲座第562期（经济）｜高龄津贴改善了老年人的心理健康吗？——基于断点回归设计的经验证据</title>
+      <link>https://em.scnu.edu.cn/a/20261224/11308.html</link>
+      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261224/11308.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:32:52 +0800</pubDate>
+      <category>经济与管理学院</category>
+      <description>题目：高龄津贴改善了老年人的心理健康吗？——基于断点回归设计的经验证据
+主讲：宗庆庆（上海财经大学）
+地点：文2栋301会议室
+主办：经济与管理学院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representation for High-Dimension Data Processing</title>
       <link>http://maths.scnu.edu.cn/a/20261225/8942.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8942.html</guid>
-      <pubDate>Sat, 19 Dec 2026 04:01:05 +0800</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:28:12 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Low-Rank Tensor Representation for High-Dimension Data Processing
 主讲：丁猛（西南交通大学数学学院）
@@ -63,6 +85,17 @@
 主办：生命科学学院</description>
     </item>
     <item>
+      <title>物理学院学术报告（第70期）北京计算科学研究中心黄肖健｜三格点开放量子行走中的动力学相变</title>
+      <link>https://physics.scnu.edu.cn/a/20261221/13466.html</link>
+      <guid isPermaLink="false">https://physics.scnu.edu.cn/a/20261221/13466.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:59:00 +0800</pubDate>
+      <category>物理学院</category>
+      <description>题目：三格点开放量子行走中的动力学相变
+主讲：黄肖健（北京计算科学研究中心）
+地点：理六栋302
+主办：物理学院</description>
+    </item>
+    <item>
       <title>学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制</title>
       <link>http://life.scnu.edu.cn/a/20261214/6888.html</link>
       <guid isPermaLink="false">http://life.scnu.edu.cn/a/20261214/6888.html</guid>
@@ -72,6 +105,17 @@
 主讲：周西坤（四川大学）
 地点：生命科学学院102会议室
 主办：生命科学学院</description>
+    </item>
+    <item>
+      <title>物理学院学术报告（第71期）荷兰莱顿大学姚志邦｜冻结引力:一种可穿越幻影分界线的暗能量模型</title>
+      <link>https://physics.scnu.edu.cn/a/20261221/13467.html</link>
+      <guid isPermaLink="false">https://physics.scnu.edu.cn/a/20261221/13467.html</guid>
+      <pubDate>Mon, 21 Dec 2026 16:02:00 +0800</pubDate>
+      <category>物理学院</category>
+      <description>题目：冻结引力:一种可穿越幻影分界线的暗能量模型
+主讲：姚志邦（荷兰莱顿大学）
+地点：理六栋302
+主办：物理学院</description>
     </item>
   </channel>
 </rss>
