@@ -4075,6 +4075,7 @@ insert into public.lecture_allowed_keys (url, allowed_actions) values
   ('https://physics.scnu.edu.cn/a/20261211/13460.html', array['visit','like','want','cal']::text[]),
   ('https://physics.scnu.edu.cn/a/20261221/13466.html', array['visit','like','want','cal']::text[]),
   ('https://physics.scnu.edu.cn/a/20261221/13467.html', array['visit','like','want','cal']::text[]),
+  ('https://physics.scnu.edu.cn/a/20261222/13471.html', array['visit','like','want','cal']::text[]),
   ('https://swc.scnu.edu.cn/collaborative/2021/1026/28.html~1', array['visit','like','want','cal']::text[]),
   ('https://swc.scnu.edu.cn/collaborative/2021/1026/28.html~2', array['visit','like','want','cal']::text[]),
   ('https://swc.scnu.edu.cn/collaborative/2021/1026/28.html~3', array['visit','like','want','cal']::text[]),

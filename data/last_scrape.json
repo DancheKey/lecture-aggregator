@@ -1,4 +1,8 @@
 {
-  "last_scrape": "2026-12-22T14:40:56+08:00",
-  "mode": "incremental"
+  "mode": "incremental",
+  "attempted_at": "2026-12-22T20:46:11+08:00",
+  "failed_sources": [
+    "国际交流合作处: 推导翻页页取回失败 1 页（首个：http://io.scnu.edu.cn/Notice/10.html）"
+  ],
+  "last_scrape": "2026-12-22T14:40:56+08:00"
 }
