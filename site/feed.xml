@@ -5,7 +5,7 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:20:05 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:21:12 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>马尧——The Method of Regions——Fundamentals and Recent Advances</title>
@@ -22,7 +22,7 @@
       <title>华师经英seminar第73期｜灵活用工的驱动因素与财务杠杆效应——机器学习与回归分析的证据</title>
       <link>https://em.scnu.edu.cn/a/20261224/11306.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261224/11306.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:30:26 +0800</pubDate>
+      <pubDate>Thu, 24 Dec 2026 04:31:33 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：灵活用工的驱动因素与财务杠杆效应——机器学习与回归分析的证据
 主讲：涂漫漫（华南师范大学经济与管理学院）
@@ -33,7 +33,7 @@
       <title>华师经管学术讲座第561期（经济）｜运动与国家</title>
       <link>https://em.scnu.edu.cn/a/20261224/11307.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261224/11307.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:47:04 +0800</pubDate>
+      <pubDate>Thu, 24 Dec 2026 04:48:11 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：运动与国家
 主讲：张琼（中国人民大学公共管理学院）
@@ -44,7 +44,7 @@
       <title>勷勤数学•专家报告-王静瑜｜Multi-View Representation via Coupling Local Consistency and High-Order Graph Embedding</title>
       <link>http://maths.scnu.edu.cn/a/20261224/8943.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261224/8943.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:22:21 +0800</pubDate>
+      <pubDate>Thu, 24 Dec 2026 04:23:28 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Multi-View Representation via Coupling Local Consistency and High-Order Graph Embedding
 主讲：王静瑜（哈尔滨工程大学）
@@ -55,7 +55,7 @@
       <title>华师经管学术讲座第562期（经济）｜高龄津贴改善了老年人的心理健康吗？——基于断点回归设计的经验证据</title>
       <link>https://em.scnu.edu.cn/a/20261224/11308.html</link>
       <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261224/11308.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:52:25 +0800</pubDate>
+      <pubDate>Thu, 24 Dec 2026 04:53:32 +0800</pubDate>
       <category>经济与管理学院</category>
       <description>题目：高龄津贴改善了老年人的心理健康吗？——基于断点回归设计的经验证据
 主讲：宗庆庆（上海财经大学）
@@ -66,7 +66,7 @@
       <title>勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representation for High-Dimension Data Processing</title>
       <link>http://maths.scnu.edu.cn/a/20261225/8942.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8942.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:47:45 +0800</pubDate>
+      <pubDate>Thu, 24 Dec 2026 04:48:52 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Low-Rank Tensor Representation for High-Dimension Data Processing
 主讲：丁猛（西南交通大学数学学院）
@@ -83,6 +83,17 @@
 主讲：魏伟（吉林大学）
 地点：生命科学学院102会议室
 主办：生命科学学院</description>
+    </item>
+    <item>
+      <title>勷勤数学•专家报告-谢和虎｜张量神经网络及其应用</title>
+      <link>http://maths.scnu.edu.cn/a/20261225/8952.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8952.html</guid>
+      <pubDate>Thu, 24 Dec 2026 04:43:05 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：张量神经网络及其应用
+主讲：谢和虎（中国科学院数学与系统科学研究院）
+地点：数科院西楼二楼会议室
+主办：数学科学学院</description>
     </item>
     <item>
       <title>物理学院学术报告（第70期）北京计算科学研究中心黄肖健｜三格点开放量子行走中的动力学相变</title>
@@ -105,6 +116,28 @@
 主讲：周西坤（四川大学）
 地点：生命科学学院102会议室
 主办：生命科学学院</description>
+    </item>
+    <item>
+      <title>勷勤数学•专家报告-陈黄鑫｜Structure-Preserving Numerical Methods for Multi-phase Flow and Compressible Gas Flow in Porous Media</title>
+      <link>http://maths.scnu.edu.cn/a/20261227/8953.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261227/8953.html</guid>
+      <pubDate>Thu, 24 Dec 2026 04:55:15 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：Structure-Preserving Numerical Methods for Multi-phase Flow and Compressible Gas Flow in Porous Media
+主讲：陈黄鑫（厦门大学）
+地点：数科院西楼二楼会议室
+主办：数学科学学院</description>
+    </item>
+    <item>
+      <title>勷勤数学•专家报告-张继伟｜Sharp error analysis of asymptotically compatible FDM and its scalable multi-GPU FFT solvers for nonlocal models</title>
+      <link>http://maths.scnu.edu.cn/a/20261227/8954.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261227/8954.html</guid>
+      <pubDate>Thu, 24 Dec 2026 04:32:44 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：Sharp error analysis of asymptotically compatible FDM and its scalable multi-GPU FFT solvers for nonlocal models
+主讲：张继伟（武汉大学）
+地点：数科院西楼二楼会议室
+主办：数学科学学院</description>
     </item>
     <item>
       <title>物理学院学术报告（第71期）荷兰莱顿大学姚志邦｜冻结引力:一种可穿越幻影分界线的暗能量模型</title>

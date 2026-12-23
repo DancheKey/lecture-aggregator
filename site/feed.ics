@@ -9,7 +9,7 @@ X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261223/602.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261224T021000Z
 DTEND:20261224T031000Z
 SUMMARY:马尧——The Method of Regions——Fundamentals and Recent Adv
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261224/11306.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261224T043000Z
 DTEND:20261224T053000Z
 SUMMARY:华师经英seminar第73期｜灵活用工的驱动因素与财务
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261224/11307.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261224T063000Z
 DTEND:20261224T073000Z
 SUMMARY:华师经管学术讲座第561期（经济）｜运动与国家
@@ -63,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261224/8943.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261224T070000Z
 DTEND:20261224T080000Z
 SUMMARY:勷勤数学•专家报告-王静瑜｜Multi-View Representation 
@@ -81,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://em.scnu.edu.cn/a/20261224/11308.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261224T074500Z
 DTEND:20261224T084500Z
 SUMMARY:华师经管学术讲座第562期（经济）｜高龄津贴改善
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261225/8942.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261225T020000Z
 DTEND:20261225T030000Z
 SUMMARY:勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representatio
@@ -119,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6889.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261225T063000Z
 DTEND:20261225T073000Z
 SUMMARY:学术讲座：肠道病毒EV-D68的呼吸道传播机制
@@ -135,8 +135,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261225/8952.html@danchekey.github.io
+DTSTAMP:20261223T212112Z
+DTSTART:20261225T063000Z
+DTEND:20261225T073000Z
+SUMMARY:勷勤数学•专家报告-谢和虎｜张量神经网络及其
+ 应用
+LOCATION:数科院西楼二楼会议室
+DESCRIPTION:题目：张量神经网络及其应用\n主讲：谢和虎（
+ 中国科学院数学与系统科学研究院）\n地点：数科院西
+ 楼二楼会议室\n主办：数学科学学院
+URL:http://maths.scnu.edu.cn/a/20261225/8952.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261221/13466.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261225T070000Z
 DTEND:20261225T080000Z
 SUMMARY:物理学院学术报告（第70期）北京计算科学研究中
@@ -154,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6888.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261225T080000Z
 DTEND:20261225T090000Z
 SUMMARY:学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制
@@ -170,8 +188,48 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261227/8953.html@danchekey.github.io
+DTSTAMP:20261223T212112Z
+DTSTART:20261227T063000Z
+DTEND:20261227T073000Z
+SUMMARY:勷勤数学•专家报告-陈黄鑫｜Structure-Preserving Numer
+ ical Methods for Multi-phase Flow and Compressible Gas Flow in Porous Med
+ ia
+LOCATION:数科院西楼二楼会议室
+DESCRIPTION:题目：Structure-Preserving Numerical Methods for Multi-phas
+ e Flow and Compressible Gas Flow in Porous Media\n主讲：陈黄鑫（
+ 厦门大学）\n地点：数科院西楼二楼会议室\n主办：数学
+ 科学学院
+URL:http://maths.scnu.edu.cn/a/20261227/8953.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261227/8954.html@danchekey.github.io
+DTSTAMP:20261223T212112Z
+DTSTART:20261227T073000Z
+DTEND:20261227T083000Z
+SUMMARY:勷勤数学•专家报告-张继伟｜Sharp error analysis of as
+ ymptotically compatible FDM and its scalable multi-GPU FFT solvers for no
+ nlocal models
+LOCATION:数科院西楼二楼会议室
+DESCRIPTION:题目：Sharp error analysis of asymptotically compatible FDM
+  and its scalable multi-GPU FFT solvers for nonlocal models\n主讲：张
+ 继伟（武汉大学）\n地点：数科院西楼二楼会议室\n主办
+ ：数学科学学院
+URL:http://maths.scnu.edu.cn/a/20261227/8954.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261221/13467.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261229T063000Z
 DTEND:20261229T073000Z
 SUMMARY:物理学院学术报告（第71期）荷兰莱顿大学姚志邦
@@ -189,7 +247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261222/13471.html@danchekey.github.io
-DTSTAMP:20261223T122005Z
+DTSTAMP:20261223T212112Z
 DTSTART:20261231T020000Z
 DTEND:20261231T030000Z
 SUMMARY:物理学院学术报告（第72期）华中科技大学朱增伟
