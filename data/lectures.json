@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:46:11+08:00",
+  "updatedAt": "2026-12-23T20:20:05+08:00",
   "data": [
     {
       "sourceUrl": "https://physics.scnu.edu.cn/a/20261222/13471.html",
@@ -305,6 +305,35 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "● 华师经英seminar第73期"
+    },
+    {
+      "sourceUrl": "http://iqm.scnu.edu.cn/a/20261223/602.html",
+      "images": [],
+      "college": "量子物质研究院",
+      "campus": "大学城",
+      "title": "马尧——The Method of Regions——Fundamentals and Recent Advances",
+      "topic": "The Method of Regions——Fundamentals and Recent Advances",
+      "lectureStart": "2026-12-24 10:10:00",
+      "lectureEnd": "2026-12-24 11:10:00",
+      "location": "理8栋118学术报告厅",
+      "speaker": "马尧",
+      "speakerTitle": "研究员",
+      "speakerAffiliation": "苏黎世联邦理工",
+      "inviter": "贾宇 教授 报告",
+      "speakerBio": "报告人2020年博士毕业于纽约州立大学石溪分校,先后于爱丁堡大学( 2020-2023 )和苏黎世联邦理工( 2023-今)任职博士后研究员。主要研究方向为散射振幅的红外结构,包括区域展开、红外减除、因子化破坏等基本理论的研究。",
+      "organizer": "量子物质研究院",
+      "publishTime": "2026-12-23 14:56:00",
+      "publishTimeSource": "position",
+      "timeConfidence": "high",
+      "timeNote": "same-year",
+      "abstract": "The Method of Regions (MoR) is a standard technique for asymptotic expansions of Feynman integrals. Its first and often hardest step is to determine the complete list of contributing regions. In practice, however, this step has long relied on experience and case-by-case heuristics. This talk gives a pedagogical introduction to MoR and then describes recent progress toward a systematic determination of regions. No prior familiarity with MoR is assumed. In the first half, I will review the basic formulation of MoR, explain why region identification is nontrivial, and introduce the geometric approach and its limitations. I will then outline recent developments. In the second half, I will focus on the region structure of massless scattering. In this scenario, most Feynman graphs feature only \"facet regions\", for which an all-order prescription is available recently (2601.22144 for wide-angle kinematics, and unpublished work for collinear kinematics): each region is characterized as a fundamental pattern constrained by two subgraph requirements. I will discuss the theoretical setup, phenomenological implications, and a short demo of its computer implementation.",
+      "llmTextEnhanced": true,
+      "llmVerdict": "consistent",
+      "llmSpeakerSource": null,
+      "llmAdopted": "speakerTitle",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "[2026年12月24日]马尧——The Method of Regions——Fundamentals and Recent Advances"
     },
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20261222/8950.html",
