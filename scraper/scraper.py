@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from functools import wraps
 from urllib.parse import urljoin, urlparse
 import urllib.robotparser  # _can_fetch() 依赖：缺失会被 except 静默吞掉，导致 robots 合规失效
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -1439,6 +1439,32 @@ def reparse_incomplete_records(out):
     return tried, filled
 
 
+def _comment_item_date(cont, url, base_url):
+    """从条目容器内的 HTML 注释里找本条目的发布日期；找不到返回 None。
+
+    部分源站把发布日期 meta 整段注释掉（如国际交流合作处列表页：
+    `<!-- <li><a href="..."><i class="fas fa-clock"></i> 2026-03-24</a></li> -->`），
+    BeautifulSoup 的 get_text() 不含注释 → 抽不到日期 → 增量翻页的 PAGESTOP
+    停止判据永不触发，每轮把整站 38 页翻到底（12-22 翻页途中撞上网络不可达而告警）。
+    只采信 href 指向本条目 URL 的注释；多个命中时优先带 fa-clock 的发布日期注释，
+    避免摘要注释里提到的其他日期被误当发布日期。
+    """
+    target = _canon_url_key(url)
+    fallback = None
+    for c in cont.find_all(string=lambda s: isinstance(s, Comment)):
+        if not any(_canon_url_key(_abs_url(h, base_url)) == target
+                   for h in re.findall(r'href=["\']([^"\']+)["\']', c)):
+            continue
+        m = _ITEM_DATE_RE.search(c)
+        if not m:
+            continue
+        if 'fa-clock' in c:
+            return m
+        if fallback is None:
+            fallback = m
+    return fallback
+
+
 def _build_item_date_map(html, list_url, base, collect_mode):
     """一次遍历建立 {详情页URL: 'YYYY-MM-DD'} 映射：取每个条目所在容器文本里的日期。
 
@@ -1465,6 +1491,8 @@ def _build_item_date_map(html, list_url, base, collect_mode):
         if not txt:
             continue
         m = _ITEM_DATE_RE.search(txt)
+        if not m and cont is not None:
+            m = _comment_item_date(cont, url, list_url or base)
         if not m:
             continue
         try:
@@ -2409,7 +2437,12 @@ def _process_source(src, year, existing_urls, is_incremental, global_exclude=Non
                         # 故不能只查 (k, None)——否则这类页面永远判为「有未入库
                         # 条目」，每轮都白翻一页。
                         _known_url_keys = {k for (k, _idx) in existing_urls}
-                        _page_all_known = bool(_page_norm_keys) and all(
+                        # 2026-12-23：本页无候选链接（collect_links 过滤后为空）也算
+                        # 「已处理」——这些条目按既有规则本就不会抓详情，不存在
+                        # 「未入库条目被截断」的问题。此前要求 _page_norm_keys 非空，
+                        # 国际交流合作处整源都是非讲座通知（候选恒 0），即使日期能读也
+                        # 永不触发 PAGESTOP、每轮把 38 页翻到底（12-22 告警根源）。
+                        _page_all_known = (not _page_norm_keys) or all(
                             (k in _known_url_keys) or ledger_hit(k)
                             for k in _page_norm_keys)
                         if _page_all_known:

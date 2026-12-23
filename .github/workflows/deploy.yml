@@ -96,6 +96,7 @@ jobs:
             tests/test_reparse_incomplete_20261120.py
             tests/test_vlm_split_title_bio_20261120.py
             tests/test_pages_smoke_20261214.py
+            tests/test_comment_item_date_20261223.py
             tests/test_mother_record_guard.py
             tests/test_stage_var_leak.py
             tests/test_ledger.py

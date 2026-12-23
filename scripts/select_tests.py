@@ -147,7 +147,8 @@ GROUPS = [
                'tests/test_source_count_consistency.py', 'tests/test_ledger.py',
                'tests/test_listdate.py', 'tests/test_llm_cache.py',
                'tests/test_module_compile.py', 'tests/test_safe_http.py',
-               'tests/test_env_flags.py']},
+               'tests/test_env_flags.py',
+               'tests/test_comment_item_date_20261223.py']},
     # 主数据（data/ 每日增量都在变；只有人工改 data/ 才值得跑对账组）。
     # scripts/test_invariants.py 是对账被测脚本（被 test_data_reconciliation 调用）
     {'name': 'data', 'pats': ['data/', 'scripts/test_invariants.py'],
