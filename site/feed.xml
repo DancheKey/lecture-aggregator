@@ -5,19 +5,8 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:21:12 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:14:02 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representation for High-Dimension Data Processing</title>
-      <link>http://maths.scnu.edu.cn/a/20261225/8942.html</link>
-      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8942.html</guid>
-      <pubDate>Thu, 24 Dec 2026 04:48:52 +0800</pubDate>
-      <category>数学科学学院</category>
-      <description>题目：Low-Rank Tensor Representation for High-Dimension Data Processing
-主讲：丁猛（西南交通大学数学学院）
-地点：数科院东楼401
-主办：数学科学学院</description>
-    </item>
     <item>
       <title>学术讲座：肠道病毒EV-D68的呼吸道传播机制</title>
       <link>http://life.scnu.edu.cn/a/20261214/6889.html</link>
@@ -33,7 +22,7 @@
       <title>勷勤数学•专家报告-谢和虎｜张量神经网络及其应用</title>
       <link>http://maths.scnu.edu.cn/a/20261225/8952.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8952.html</guid>
-      <pubDate>Thu, 24 Dec 2026 04:43:05 +0800</pubDate>
+      <pubDate>Fri, 25 Dec 2026 09:22:00 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：张量神经网络及其应用
 主讲：谢和虎（中国科学院数学与系统科学研究院）
@@ -52,6 +41,17 @@
 主办：物理学院</description>
     </item>
     <item>
+      <title>勷勤数学•专家报告-王飞｜偏微分方程的随机神经网络方法</title>
+      <link>http://maths.scnu.edu.cn/a/20261225/8957.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8957.html</guid>
+      <pubDate>Fri, 25 Dec 2026 11:02:00 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：偏微分方程的随机神经网络方法
+主讲：王飞（西安交通大学）
+地点：数科院西楼二楼会议室
+主办：数学科学学院</description>
+    </item>
+    <item>
       <title>学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制</title>
       <link>http://life.scnu.edu.cn/a/20261214/6888.html</link>
       <guid isPermaLink="false">http://life.scnu.edu.cn/a/20261214/6888.html</guid>
@@ -63,10 +63,21 @@
 主办：生命科学学院</description>
     </item>
     <item>
+      <title>勷勤数学•领军学者报告-黄忠亿｜Asymptotic analysis and numerical method for singularly perturbed eigenvalue problems</title>
+      <link>http://maths.scnu.edu.cn/a/20261225/8955.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261225/8955.html</guid>
+      <pubDate>Fri, 25 Dec 2026 10:55:00 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：Asymptotic analysis and numerical method for singularly perturbed eigenvalue problems
+主讲：黄忠亿（清华大学）
+地点：数科院西楼二楼会议室
+主办：数学科学学院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-陈黄鑫｜Structure-Preserving Numerical Methods for Multi-phase Flow and Compressible Gas Flow in Porous Media</title>
       <link>http://maths.scnu.edu.cn/a/20261227/8953.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261227/8953.html</guid>
-      <pubDate>Thu, 24 Dec 2026 04:55:15 +0800</pubDate>
+      <pubDate>Fri, 25 Dec 2026 13:48:05 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Structure-Preserving Numerical Methods for Multi-phase Flow and Compressible Gas Flow in Porous Media
 主讲：陈黄鑫（厦门大学）
@@ -77,7 +88,7 @@
       <title>勷勤数学•专家报告-张继伟｜Sharp error analysis of asymptotically compatible FDM and its scalable multi-GPU FFT solvers for nonlocal models</title>
       <link>http://maths.scnu.edu.cn/a/20261227/8954.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261227/8954.html</guid>
-      <pubDate>Thu, 24 Dec 2026 04:32:44 +0800</pubDate>
+      <pubDate>Fri, 25 Dec 2026 13:25:34 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Sharp error analysis of asymptotically compatible FDM and its scalable multi-GPU FFT solvers for nonlocal models
 主讲：张继伟（武汉大学）
@@ -105,6 +116,28 @@
 主讲：朱增伟（华中科技大学）
 地点：理六栋302
 主办：物理学院</description>
+    </item>
+    <item>
+      <title>勷勤数学•专家报告-谭超强｜ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明</title>
+      <link>http://maths.scnu.edu.cn/a/20261231/8959.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261231/8959.html</guid>
+      <pubDate>Fri, 25 Dec 2026 13:24:32 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明
+主讲：谭超强（汕头大学）
+地点：数科院东楼507
+主办：数学科学学院</description>
+    </item>
+    <item>
+      <title>勷勤数学•领军学者报告-聂天洋｜Partially Observed Indefinite LQ Mean-Field Game and Optimal Control</title>
+      <link>http://maths.scnu.edu.cn/a/20270110/8956.html</link>
+      <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20270110/8956.html</guid>
+      <pubDate>Fri, 25 Dec 2026 13:32:22 +0800</pubDate>
+      <category>数学科学学院</category>
+      <description>题目：Partially Observed Indefinite LQ Mean-Field Game and Optimal Control
+主讲：聂天洋（山东大学）
+地点：数科院西楼二楼会议室
+主办：数学科学学院</description>
     </item>
   </channel>
 </rss>

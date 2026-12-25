@@ -8,26 +8,8 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261225/8942.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
-DTSTART:20261225T020000Z
-DTEND:20261225T030000Z
-SUMMARY:勷勤数学•专家报告-丁猛｜Low-Rank Tensor Representatio
- n for High-Dimension Data Processing
-LOCATION:数科院东楼401
-DESCRIPTION:题目：Low-Rank Tensor Representation for High-Dimension Dat
- a Processing\n主讲：丁猛（西南交通大学数学学院）\n地点
- ：数科院东楼401\n主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261225/8942.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6889.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261225T063000Z
 DTEND:20261225T073000Z
 SUMMARY:学术讲座：肠道病毒EV-D68的呼吸道传播机制
@@ -44,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261225/8952.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261225T063000Z
 DTEND:20261225T073000Z
 SUMMARY:勷勤数学•专家报告-谢和虎｜张量神经网络及其
@@ -62,7 +44,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261221/13466.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261225T070000Z
 DTEND:20261225T080000Z
 SUMMARY:物理学院学术报告（第70期）北京计算科学研究中
@@ -79,8 +61,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261225/8957.html@danchekey.github.io
+DTSTAMP:20261225T061402Z
+DTSTART:20261225T073000Z
+DTEND:20261225T083000Z
+SUMMARY:勷勤数学•专家报告-王飞｜偏微分方程的随机神
+ 经网络方法
+LOCATION:数科院西楼二楼会议室
+DESCRIPTION:题目：偏微分方程的随机神经网络方法\n主讲：
+ 王飞（西安交通大学）\n地点：数科院西楼二楼会议室\n
+ 主办：数学科学学院
+URL:http://maths.scnu.edu.cn/a/20261225/8957.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://life.scnu.edu.cn/a/20261214/6888.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261225T080000Z
 DTEND:20261225T090000Z
 SUMMARY:学术讲座：铜绿假单胞菌慢性呼吸道感染致病机制
@@ -96,8 +96,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261225/8955.html@danchekey.github.io
+DTSTAMP:20261225T061402Z
+DTSTART:20261225T083000Z
+DTEND:20261225T093000Z
+SUMMARY:勷勤数学•领军学者报告-黄忠亿｜Asymptotic analysis 
+ and numerical method for singularly perturbed eigenvalue problems
+LOCATION:数科院西楼二楼会议室
+DESCRIPTION:题目：Asymptotic analysis and numerical method for singular
+ ly perturbed eigenvalue problems\n主讲：黄忠亿（清华大学）\n
+ 地点：数科院西楼二楼会议室\n主办：数学科学学院
+URL:http://maths.scnu.edu.cn/a/20261225/8955.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261227/8953.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261227T063000Z
 DTEND:20261227T073000Z
 SUMMARY:勷勤数学•专家报告-陈黄鑫｜Structure-Preserving Numer
@@ -117,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261227/8954.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261227T073000Z
 DTEND:20261227T083000Z
 SUMMARY:勷勤数学•专家报告-张继伟｜Sharp error analysis of as
@@ -137,7 +155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261221/13467.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261229T063000Z
 DTEND:20261229T073000Z
 SUMMARY:物理学院学术报告（第71期）荷兰莱顿大学姚志邦
@@ -155,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261222/13471.html@danchekey.github.io
-DTSTAMP:20261223T212112Z
+DTSTAMP:20261225T061402Z
 DTSTART:20261231T020000Z
 DTEND:20261231T030000Z
 SUMMARY:物理学院学术报告（第72期）华中科技大学朱增伟
@@ -166,6 +184,42 @@ DESCRIPTION:题目：热霍尔效应作为量子材料的探测手段:从
  声子本征机制到多能隙超导电性\n主讲：朱增伟（华中
  科技大学）\n地点：理六栋302\n主办：物理学院
 URL:https://physics.scnu.edu.cn/a/20261222/13471.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20261231/8959.html@danchekey.github.io
+DTSTAMP:20261225T061402Z
+DTSTART:20261231T070000Z
+DTEND:20261231T080000Z
+SUMMARY:勷勤数学•专家报告-谭超强｜ℓ²上不变子空间问
+ 题的反例--解读 Claude (Anthropic\, 2026) 的证明
+LOCATION:数科院东楼507
+DESCRIPTION:题目：ℓ²上不变子空间问题的反例--解读 Claude
+  (Anthropic\, 2026) 的证明\n主讲：谭超强（汕头大学）\n地
+ 点：数科院东楼507\n主办：数学科学学院
+URL:http://maths.scnu.edu.cn/a/20261231/8959.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:http://maths.scnu.edu.cn/a/20270110/8956.html@danchekey.github.io
+DTSTAMP:20261225T061402Z
+DTSTART:20270110T030000Z
+DTEND:20270110T040300Z
+SUMMARY:勷勤数学•领军学者报告-聂天洋｜Partially Observed I
+ ndefinite LQ Mean-Field Game and Optimal Control
+LOCATION:数科院西楼二楼会议室
+DESCRIPTION:题目：Partially Observed Indefinite LQ Mean-Field Game and 
+ Optimal Control\n主讲：聂天洋（山东大学）\n地点：数科院
+ 西楼二楼会议室\n主办：数学科学学院
+URL:http://maths.scnu.edu.cn/a/20270110/8956.html
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
