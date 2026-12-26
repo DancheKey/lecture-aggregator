@@ -5,13 +5,13 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:14:02 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:09:22 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>勷勤数学•专家报告-陈黄鑫｜Structure-Preserving Numerical Methods for Multi-phase Flow and Compressible Gas Flow in Porous Media</title>
       <link>http://maths.scnu.edu.cn/a/20261227/8953.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261227/8953.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:48:05 +0800</pubDate>
+      <pubDate>Sun, 27 Dec 2026 03:43:25 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Structure-Preserving Numerical Methods for Multi-phase Flow and Compressible Gas Flow in Porous Media
 主讲：陈黄鑫（厦门大学）
@@ -22,7 +22,7 @@
       <title>勷勤数学•专家报告-张继伟｜Sharp error analysis of asymptotically compatible FDM and its scalable multi-GPU FFT solvers for nonlocal models</title>
       <link>http://maths.scnu.edu.cn/a/20261227/8954.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261227/8954.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:25:34 +0800</pubDate>
+      <pubDate>Sun, 27 Dec 2026 03:20:54 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Sharp error analysis of asymptotically compatible FDM and its scalable multi-GPU FFT solvers for nonlocal models
 主讲：张继伟（武汉大学）
@@ -55,7 +55,7 @@
       <title>勷勤数学•专家报告-谭超强｜ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明</title>
       <link>http://maths.scnu.edu.cn/a/20261231/8959.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261231/8959.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:24:32 +0800</pubDate>
+      <pubDate>Sun, 27 Dec 2026 03:19:52 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明
 主讲：谭超强（汕头大学）
@@ -66,7 +66,7 @@
       <title>勷勤数学•领军学者报告-聂天洋｜Partially Observed Indefinite LQ Mean-Field Game and Optimal Control</title>
       <link>http://maths.scnu.edu.cn/a/20270110/8956.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20270110/8956.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:32:22 +0800</pubDate>
+      <pubDate>Sun, 27 Dec 2026 03:27:42 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Partially Observed Indefinite LQ Mean-Field Game and Optimal Control
 主讲：聂天洋（山东大学）

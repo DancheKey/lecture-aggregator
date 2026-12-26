@@ -2570,6 +2570,8 @@ insert into public.lecture_allowed_keys (url, allowed_actions) values
   ('http://maths.scnu.edu.cn/a/20261225/8955.html', array['visit','like','want','cal']::text[]),
   ('http://maths.scnu.edu.cn/a/20261225/8957.html', array['visit','like','want','cal']::text[]),
   ('http://maths.scnu.edu.cn/a/20261225/8958.html', array['visit','like','want','cal']::text[]),
+  ('http://maths.scnu.edu.cn/a/20261226/8960.html', array['visit','like','want','cal']::text[]),
+  ('http://maths.scnu.edu.cn/a/20261226/8961.html', array['visit','like','want','cal']::text[]),
   ('http://maths.scnu.edu.cn/a/20261227/8953.html', array['visit','like','want','cal']::text[]),
   ('http://maths.scnu.edu.cn/a/20261227/8954.html', array['visit','like','want','cal']::text[]),
   ('http://maths.scnu.edu.cn/a/20261231/8959.html', array['visit','like','want','cal']::text[]),
