@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:09:22+08:00",
+  "updatedAt": "2026-12-28T14:41:55+08:00",
   "data": [
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20270110/8956.html",
@@ -98,6 +98,35 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "2026年12月31日 物理学院学术报告（第72期）华中科技大学朱增伟教授"
+    },
+    {
+      "sourceUrl": "http://iqm.scnu.edu.cn/a/20261228/604.html",
+      "images": [],
+      "college": "量子物质研究院",
+      "campus": "大学城",
+      "title": "李婉辰——One-Point Energy and Charge Correlators",
+      "topic": "One-Point Energy and Charge Correlators",
+      "lectureStart": "2026-12-30 14:30:00",
+      "lectureEnd": "2026-12-30 15:30:00",
+      "location": "理8栋118学术报告厅",
+      "speaker": "李婉辰",
+      "speakerTitle": "博士",
+      "speakerAffiliation": "复旦大学",
+      "inviter": "邢宏喜 研究员 报告",
+      "speakerBio": "Wanchen Li is a postdoctoral researcher in Fudan University's Department of Physics. Dr. Li earned a B.S. from Nanjing University (2017) and a Ph.D. from the Pennsylvania State University (2024) in physics. Li's research in perturbative QCD and collider physics focuses on small-x gluon dynamics, nucleon spin structure, and jets. Dr. Li was selected for Fudan's Special Program for Overseas Talent Recruitment in 2024 and received an NSFC Young Scientists Fund (C) grant in 2026.",
+      "organizer": "量子物质研究院",
+      "publishTime": "2026-12-28 10:39:00",
+      "publishTimeSource": "position",
+      "timeConfidence": "high",
+      "timeNote": "authoritative-label",
+      "abstract": "One-point energy and charge correlators characterize the angular distributions of energy and electric charge in high-energy collisions. In this talk, I will present our recent theoretical developments in these observables, focusing on their spin-dependent factorization and their sensitivity to nucleon transversity through the Collins effect. I will then extend the discussion to more general conserved currents and explore how joint measurements of electric charge, baryon number, and strangeness can probe the microscopic mechanisms of color screening during hadronization.",
+      "llmTextEnhanced": true,
+      "llmVerdict": "consistent",
+      "llmSpeakerSource": null,
+      "llmAdopted": "speakerTitle",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "[2026年12月30日]李婉辰——One-Point Energy and Charge Correlators"
     },
     {
       "sourceUrl": "https://physics.scnu.edu.cn/a/20261221/13467.html",
