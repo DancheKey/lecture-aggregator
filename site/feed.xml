@@ -5,7 +5,7 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:41:55 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:17:42 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>物理学院学术报告（第71期）荷兰莱顿大学姚志邦｜冻结引力:一种可穿越幻影分界线的暗能量模型</title>
@@ -30,6 +30,17 @@
 主办：量子物质研究院</description>
     </item>
     <item>
+      <title>学术讲座 | Emotion, Motivation, and Identity Negotiation in Language Learning: A Multiple-Case Study across Guangdong and Texas</title>
+      <link>http://sfs.scnu.edu.cn/a/20261228/3798.html</link>
+      <guid isPermaLink="false">http://sfs.scnu.edu.cn/a/20261228/3798.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:18:00 +0800</pubDate>
+      <category>外国语言文化学院</category>
+      <description>题目：学术讲座 | Emotion, Motivation, and Identity Negotiation in Language Learning: A Multiple-Case Study across Guangdong and Texas
+主讲：甄福飚（华南师范大学外国语言文化学院）
+地点：文科楼832
+主办：外国语言文化学院</description>
+    </item>
+    <item>
       <title>物理学院学术报告（第72期）华中科技大学朱增伟教授｜热霍尔效应作为量子材料的探测手段:从声子本征机制到多能隙超导电性</title>
       <link>https://physics.scnu.edu.cn/a/20261222/13471.html</link>
       <guid isPermaLink="false">https://physics.scnu.edu.cn/a/20261222/13471.html</guid>
@@ -44,7 +55,7 @@
       <title>勷勤数学•专家报告-谭超强｜ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明</title>
       <link>http://maths.scnu.edu.cn/a/20261231/8959.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261231/8959.html</guid>
-      <pubDate>Mon, 28 Dec 2026 13:52:25 +0800</pubDate>
+      <pubDate>Mon, 28 Dec 2026 21:28:12 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明
 主讲：谭超强（汕头大学）
@@ -55,7 +66,7 @@
       <title>勷勤数学•领军学者报告-聂天洋｜Partially Observed Indefinite LQ Mean-Field Game and Optimal Control</title>
       <link>http://maths.scnu.edu.cn/a/20270110/8956.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20270110/8956.html</guid>
-      <pubDate>Mon, 28 Dec 2026 14:00:15 +0800</pubDate>
+      <pubDate>Mon, 28 Dec 2026 21:36:02 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Partially Observed Indefinite LQ Mean-Field Game and Optimal Control
 主讲：聂天洋（山东大学）
