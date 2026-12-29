@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:https://physics.scnu.edu.cn/a/20261221/13467.html@danchekey.github.io
-DTSTAMP:20261228T141742Z
-DTSTART:20261229T063000Z
-DTEND:20261229T073000Z
-SUMMARY:物理学院学术报告（第71期）荷兰莱顿大学姚志邦
- ｜冻结引力:一种可穿越幻影分界线的暗能量模型
-LOCATION:理六栋302
-DESCRIPTION:题目：冻结引力:一种可穿越幻影分界线的暗能
- 量模型\n主讲：姚志邦（荷兰莱顿大学）\n地点：理六栋
- 302\n主办：物理学院
-URL:https://physics.scnu.edu.cn/a/20261221/13467.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261228/604.html@danchekey.github.io
 DTSTAMP:20261228T141742Z
 DTSTART:20261230T063000Z
