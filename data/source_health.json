@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-09",
-      "checkedAt": "2026-12-09T19:30:46+08:00",
-      "totalUrls": 61,
-      "failCount": 0,
-      "suspectCount": 0,
-      "unconfiguredCount": 1,
-      "failedKeys": []
-    },
-    {
       "date": "2026-12-10",
       "checkedAt": "2026-12-10T02:59:46+08:00",
       "totalUrls": 61,
@@ -542,9 +533,18 @@
       "suspectCount": 0,
       "unconfiguredCount": 1,
       "failedKeys": []
+    },
+    {
+      "date": "2026-12-29",
+      "checkedAt": "2026-12-29T08:39:49+08:00",
+      "totalUrls": 61,
+      "failCount": 0,
+      "suspectCount": 0,
+      "unconfiguredCount": 1,
+      "failedKeys": []
     }
   ],
-  "lastCheckedAt": "2026-12-28T22:18:19+08:00",
+  "lastCheckedAt": "2026-12-29T08:39:49+08:00",
   "lastResults": [
     {
       "source": "教育科学学院",
