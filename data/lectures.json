@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:17:42+08:00",
+  "updatedAt": "2026-12-30T14:43:21+08:00",
   "data": [
     {
       "sourceUrl": "http://maths.scnu.edu.cn/a/20270110/8956.html",
@@ -69,6 +69,36 @@
       "timeUnknownSource": "auto",
       "timeUnknown": false,
       "listTitle": "勷勤数学•专家报告-谭超强"
+    },
+    {
+      "sourceUrl": "https://em.scnu.edu.cn/a/20261231/11316.html",
+      "images": [],
+      "college": "经济与管理学院",
+      "campus": "大学城",
+      "title": "华师经英seminar第74期",
+      "topic": "Do children's time preferences predict future school outcomes?",
+      "lectureStart": "2026-12-31 12:30:00",
+      "lectureEnd": null,
+      "location": "大学城校园文2栋301会议室",
+      "speaker": "吴冰蓝",
+      "speakerTitle": "青年英才、特聘副研究员",
+      "speakerAffiliation": "华南师范大学",
+      "inviter": "",
+      "speakerBio": "吴冰蓝,暨南大学经济学博士,华南师范大学经济与管理学院青年英才、特聘副研究员。主要研究领域为劳动经济学、教育经济学。主持广东省哲学社会科学规划基金青年项目1项。研究成果发表于China Economic Review和《教育发展研究》《教育与经济》等国内外权威学术期刊。",
+      "organizer": "经济与管理学院",
+      "publishTime": null,
+      "publishTimeSource": "url_proxy",
+      "timeConfidence": "high",
+      "timeNote": "authoritative-label",
+      "abstract": "This paper uses a large longitudinal dataset to study the predictive power of children's time preferences on their future school outcomes, accounting simultaneously for cognitive (IQ) and noncognitive skills (the Big Five). We show that controlling for children's IQ and the Big Five substantially reduces the association between time preferences and later outcomes. Based on Shapley-Owen decomposition results, time preferences only have negligible predictive power over both cognitive and behavioral outcomes. In contrast, conscientiousness contributes the most in predicting behavioral outcomes, while IQ and conscientiousness are the most significant predictors of cognitive outcomes.",
+      "newsFilterBypass": true,
+      "llmTextEnhanced": true,
+      "llmVerdict": "consistent",
+      "llmSpeakerSource": null,
+      "llmAdopted": "speakerTitle|speakerAffiliation",
+      "timeUnknownSource": "auto",
+      "timeUnknown": false,
+      "listTitle": "● 华师经英seminar第74期"
     },
     {
       "sourceUrl": "https://physics.scnu.edu.cn/a/20261222/13471.html",

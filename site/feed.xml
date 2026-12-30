@@ -5,7 +5,7 @@
     <link>https://danchekey.github.io/lecture-aggregator/</link>
     <description>汇集华南师范大学各学院与部处的学术讲座，自动抓取 53 个信息源，每天更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:17:42 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:43:21 +0800</lastBuildDate>
     <atom:link href="https://danchekey.github.io/lecture-aggregator/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>李婉辰——One-Point Energy and Charge Correlators</title>
@@ -41,10 +41,21 @@
 主办：物理学院</description>
     </item>
     <item>
+      <title>华师经英seminar第74期｜Do children&apos;s time preferences predict future school outcomes?</title>
+      <link>https://em.scnu.edu.cn/a/20261231/11316.html</link>
+      <guid isPermaLink="false">https://em.scnu.edu.cn/a/20261231/11316.html</guid>
+      <pubDate>Wed, 30 Dec 2026 13:55:35 +0800</pubDate>
+      <category>经济与管理学院</category>
+      <description>题目：Do children&apos;s time preferences predict future school outcomes?
+主讲：吴冰蓝（华南师范大学）
+地点：大学城校园文2栋301会议室
+主办：经济与管理学院</description>
+    </item>
+    <item>
       <title>勷勤数学•专家报告-谭超强｜ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明</title>
       <link>http://maths.scnu.edu.cn/a/20261231/8959.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20261231/8959.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:28:12 +0800</pubDate>
+      <pubDate>Wed, 30 Dec 2026 13:53:51 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：ℓ²上不变子空间问题的反例--解读 Claude (Anthropic, 2026) 的证明
 主讲：谭超强（汕头大学）
@@ -55,7 +66,7 @@
       <title>勷勤数学•领军学者报告-聂天洋｜Partially Observed Indefinite LQ Mean-Field Game and Optimal Control</title>
       <link>http://maths.scnu.edu.cn/a/20270110/8956.html</link>
       <guid isPermaLink="false">http://maths.scnu.edu.cn/a/20270110/8956.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:36:02 +0800</pubDate>
+      <pubDate>Wed, 30 Dec 2026 14:01:41 +0800</pubDate>
       <category>数学科学学院</category>
       <description>题目：Partially Observed Indefinite LQ Mean-Field Game and Optimal Control
 主讲：聂天洋（山东大学）

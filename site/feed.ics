@@ -9,7 +9,7 @@ X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
 UID:http://iqm.scnu.edu.cn/a/20261228/604.html@danchekey.github.io
-DTSTAMP:20261228T141742Z
+DTSTAMP:20261230T064321Z
 DTSTART:20261230T063000Z
 DTEND:20261230T073000Z
 SUMMARY:李婉辰——One-Point Energy and Charge Correlators
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://sfs.scnu.edu.cn/a/20261228/3798.html@danchekey.github.io
-DTSTAMP:20261228T141742Z
+DTSTAMP:20261230T064321Z
 DTSTART:20261230T070000Z
 DTEND:20261230T080000Z
 SUMMARY:学术讲座 | Emotion\, Motivation\, and Identity Negotiation in 
@@ -45,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https://physics.scnu.edu.cn/a/20261222/13471.html@danchekey.github.io
-DTSTAMP:20261228T141742Z
+DTSTAMP:20261230T064321Z
 DTSTART:20261231T020000Z
 DTEND:20261231T030000Z
 SUMMARY:物理学院学术报告（第72期）华中科技大学朱增伟
@@ -63,8 +63,26 @@ DESCRIPTION:讲座即将开始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:https://em.scnu.edu.cn/a/20261231/11316.html@danchekey.github.io
+DTSTAMP:20261230T064321Z
+DTSTART:20261231T043000Z
+DTEND:20261231T053000Z
+SUMMARY:华师经英seminar第74期｜Do children's time preferences predi
+ ct future school outcomes?
+LOCATION:大学城校园文2栋301会议室
+DESCRIPTION:题目：Do children's time preferences predict future school 
+ outcomes?\n主讲：吴冰蓝（华南师范大学）\n地点：大学城
+ 校园文2栋301会议室\n主办：经济与管理学院
+URL:https://em.scnu.edu.cn/a/20261231/11316.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:讲座即将开始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261231/8959.html@danchekey.github.io
-DTSTAMP:20261228T141742Z
+DTSTAMP:20261230T064321Z
 DTSTART:20261231T070000Z
 DTEND:20261231T080000Z
 SUMMARY:勷勤数学•专家报告-谭超强｜ℓ²上不变子空间问
@@ -82,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20270110/8956.html@danchekey.github.io
-DTSTAMP:20261228T141742Z
+DTSTAMP:20261230T064321Z
 DTSTART:20270110T030000Z
 DTEND:20270110T040300Z
 SUMMARY:勷勤数学•领军学者报告-聂天洋｜Partially Observed I

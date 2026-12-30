@@ -2,15 +2,6 @@
   "history": [
     {
       "date": "2026-12-11",
-      "checkedAt": "2026-12-11T04:55:15+08:00",
-      "totalUrls": 61,
-      "failCount": 0,
-      "suspectCount": 0,
-      "unconfiguredCount": 1,
-      "failedKeys": []
-    },
-    {
-      "date": "2026-12-11",
       "checkedAt": "2026-12-11T16:16:04+08:00",
       "totalUrls": 61,
       "failCount": 0,
@@ -542,9 +533,21 @@
       "suspectCount": 0,
       "unconfiguredCount": 1,
       "failedKeys": []
+    },
+    {
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-30T14:45:10+08:00",
+      "totalUrls": 61,
+      "failCount": 2,
+      "suspectCount": 0,
+      "unconfiguredCount": 1,
+      "failedKeys": [
+        "https://jykxsw.scnu.edu.cn/xueshukeyan/Academic_Trends/2.html",
+        "https://yjsy.scnu.edu.cn/tzgg/"
+      ]
     }
   ],
-  "lastCheckedAt": "2026-12-30T06:15:37+08:00",
+  "lastCheckedAt": "2026-12-30T14:45:10+08:00",
   "lastResults": [
     {
       "source": "教育科学学院",
@@ -844,8 +847,8 @@
       "source": "教育科学学院（汕尾）",
       "campus": "汕尾",
       "url": "https://jykxsw.scnu.edu.cn/xueshukeyan/Academic_Trends/2.html",
-      "status": "ok",
-      "detail": "HTTP 200"
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "source": "数据科学与工程学院",
@@ -956,8 +959,8 @@
       "source": "研究生院",
       "campus": "校级",
       "url": "https://yjsy.scnu.edu.cn/tzgg/",
-      "status": "ok",
-      "detail": "HTTP 200"
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "source": "科学研究院",
