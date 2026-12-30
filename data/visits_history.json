@@ -1200,6 +1200,17 @@
       "uv_delta": null,
       "pv_delta": 0,
       "note": ""
+    },
+    {
+      "date": "2026-12-31",
+      "capturedAt": "2026-12-31T07:44:05+08:00",
+      "site_pv": 2299,
+      "site_uv": null,
+      "page_pv": null,
+      "page_uv": null,
+      "uv_delta": null,
+      "pv_delta": 0,
+      "note": ""
     }
   ]
 }
