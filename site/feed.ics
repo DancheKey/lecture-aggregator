@@ -8,43 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:https://physics.scnu.edu.cn/a/20261222/13471.html@danchekey.github.io
-DTSTAMP:20261230T064321Z
-DTSTART:20261231T020000Z
-DTEND:20261231T030000Z
-SUMMARY:物理学院学术报告（第72期）华中科技大学朱增伟
- 教授｜热霍尔效应作为量子材料的探测手段:从声子本征
- 机制到多能隙超导电性
-LOCATION:理六栋302
-DESCRIPTION:题目：热霍尔效应作为量子材料的探测手段:从
- 声子本征机制到多能隙超导电性\n主讲：朱增伟（华中
- 科技大学）\n地点：理六栋302\n主办：物理学院
-URL:https://physics.scnu.edu.cn/a/20261222/13471.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:https://em.scnu.edu.cn/a/20261231/11316.html@danchekey.github.io
-DTSTAMP:20261230T064321Z
-DTSTART:20261231T043000Z
-DTEND:20261231T053000Z
-SUMMARY:华师经英seminar第74期｜Do children's time preferences predi
- ct future school outcomes?
-LOCATION:大学城校园文2栋301会议室
-DESCRIPTION:题目：Do children's time preferences predict future school 
- outcomes?\n主讲：吴冰蓝（华南师范大学）\n地点：大学城
- 校园文2栋301会议室\n主办：经济与管理学院
-URL:https://em.scnu.edu.cn/a/20261231/11316.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20261231/8959.html@danchekey.github.io
 DTSTAMP:20261230T064321Z
 DTSTART:20261231T070000Z
