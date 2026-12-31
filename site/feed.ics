@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:汇集华南师范大学各学院与部处的学术讲座，
  自动抓取 53 个信息源，每天更新。
 BEGIN:VEVENT
-UID:http://maths.scnu.edu.cn/a/20261231/8959.html@danchekey.github.io
-DTSTAMP:20261230T064321Z
-DTSTART:20261231T070000Z
-DTEND:20261231T080000Z
-SUMMARY:勷勤数学•专家报告-谭超强｜ℓ²上不变子空间问
- 题的反例--解读 Claude (Anthropic\, 2026) 的证明
-LOCATION:数科院东楼507
-DESCRIPTION:题目：ℓ²上不变子空间问题的反例--解读 Claude
-  (Anthropic\, 2026) 的证明\n主讲：谭超强（汕头大学）\n地
- 点：数科院东楼507\n主办：数学科学学院
-URL:http://maths.scnu.edu.cn/a/20261231/8959.html
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:讲座即将开始
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:http://maths.scnu.edu.cn/a/20270110/8956.html@danchekey.github.io
 DTSTAMP:20261230T064321Z
 DTSTART:20270110T030000Z
